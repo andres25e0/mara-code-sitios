@@ -1,0 +1,19 @@
+{
+  "name": "estudio-rivera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portafolio de Estudio Rivera con plano interactivo y visor 3D de Casa Umbral (HTML, CSS y JavaScript sin framework).",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs --port 5173",
+    "build": "node tools/build.mjs",
+    "vendor": "node tools/vendor.mjs",
+    "renders": "node tools/serve.mjs --port 5174 --allow-render-save"
+  },
+  "devDependencies": {
+    "@fontsource-variable/google-sans-code": "^5.3.3",
+    "@fontsource-variable/google-sans-flex": "^5.3.5",
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}

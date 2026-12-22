@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generador de imágenes · Casa Umbral</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../vendor/three/three.module.js",
+          "three/addons/": "../vendor/three/addons/"
+        }
+      }
+    </script>
+    <style>
+      body {
+        padding: 16px;
+        background: #d9d4cb;
+      }
+      #log {
+        margin-bottom: 12px;
+        font: 13px/1.5 var(--font-ui);
+        white-space: pre-wrap;
+      }
+      #stage {
+        position: relative;
+        overflow: hidden;
+        transform-origin: 0 0;
+      }
+      #stage canvas {
+        width: 100%;
+        height: 100%;
+      }
+      /* rótulos más grandes en las vistas fijas, que se muestran reducidas */
+      #stage.big-labels .label3d {
+        font-size: 12px;
+      }
+      #stage.big-labels .label3d--north {
+        font-size: 15px;
+      }
+      #stage.xl-labels .label3d--level {
+        padding: 4px 10px;
+        font-size: 16px;
+      }
+      #out {
+        display: block;
+        max-width: 100%;
+        margin-top: 12px;
+        box-shadow: 0 2px 12px rgb(0 0 0 / 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      Genera las imágenes del sitio a partir del modelo 3D.
+      1. node tools/serve.mjs --port 5174 --allow-render-save
+      2. Abre http://localhost:5174/tools/render.html?save=1   (todas, guardadas en assets/renders/)
+         o   http://localhost:5174/tools/render.html?shot=casa  (vista previa de una sola, sin guardar)
+    -->
+    <p id="log">Preparando…</p>
+    <div id="stage"><div class="labels-layer"></div></div>
+    <img id="out" alt="" />
+    <script type="module" src="./render.js"></script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Café Aurora, cafetería (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Sitio de ejemplo de una cafetería ficticia, creado por Mara Code para mostrar cómo puede verse tu negocio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFD9BF">
+  <link rel="icon" href="img/cafe-aurora.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/bricolage-grotesque-opsz.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/cafe-aurora.css?v=16">
+</head>
+<body data-demo="menu" data-hora="manana">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="cafe-aurora.html">Café Aurora</a>
+    <nav class="cab__menu" id="menu" aria-label="Café Aurora"><a href="cafe-aurora-menu.html">Menú</a><a href="cafe-aurora-grano.html">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav>
+    <button type="button" class="mi-pedido" data-abrir="v-pedido" data-pedido-boton aria-label="Ver pedido">Pedido<b data-pedido-n>0</b></button><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="amanecer">
+      <span class="sol" aria-hidden="true"></span>
+      <div class="amanecer__in">
+        <div>
+          <div class="reloj" data-reloj role="group" aria-label="Momento del día"><button type="button" data-h="manana" aria-pressed="true">Mañana</button><button type="button" data-h="mediodia" aria-pressed="false">Mediodía</button><button type="button" data-h="tarde" aria-pressed="false">Tarde</button></div>
+          <h1 data-saludo>Buenos días.</h1>
+          <p data-frase>Abrimos cuando sale el sol. El café de olla ya está en la lumbre.</p>
+          <div class="amanecer__b"><a class="boton" href="cafe-aurora-menu.html">Ver el menú</a><span class="luz" data-estado>Abierto todos los días</span></div>
+        </div>
+        <div class="plato" data-plato><img src="../assets/images/fotos/chilaquiles.webp" alt="Chilaquiles verdes" width="560" height="560" fetchpriority="high"><button type="button" data-etiqueta>Chilaquiles verdes, $145</button></div>
+      </div>
+    </section>
+
+    <section class="corrida" aria-labelledby="t-cor">
+      <div class="corrida__l" data-r><h2 class="titulo" id="t-cor">¿Qué hay de comer?</h2><p>Comida corrida de una a cinco, con agua fresca y tortillas. Cambia cada día y cuando se acaba, se acabó.</p><div class="pildoras" data-semana role="group" aria-label="Día de la semana"></div></div>
+      <div class="corrida__m" data-r style="--d:.08s"><header><span data-corrida-dia aria-live="polite"></span><b>$130</b></header><ol data-corrida></ol><button type="button" class="boton" data-corrida-pedir>Apartar la de hoy</button></div>
+    </section>
+
+    <section class="mesa" aria-labelledby="t-menu">
+      <div class="mesa__t" data-r><h2 class="titulo" id="t-menu">Siéntate, ya está servido.</h2><a class="boton" href="cafe-aurora-menu.html">Ver los 23 platillos</a></div>
+      <ul class="platos">
+        <li data-r style="--d:0s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/chilaquiles.webp" srcset="../assets/images/fotos/p/chilaquiles.webp 400w, ../assets/images/fotos/chilaquiles.webp 560w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="560" height="560" loading="lazy" decoding="async"><h3>Chilaquiles verdes</h3><p>Con huevo pochado<b>$145</b></p></a></li>
+        <li data-r style="--d:0.06s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/peltre.webp" srcset="../assets/images/fotos/p/peltre.webp 400w, ../assets/images/fotos/peltre.webp 560w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="560" height="560" loading="lazy" decoding="async"><h3>Café de olla</h3><p>Canela y piloncillo<b>$55</b></p></a></li>
+        <li data-r style="--d:0.12s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/hotcakes.webp" srcset="../assets/images/fotos/p/hotcakes.webp 400w, ../assets/images/fotos/hotcakes.webp 900w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="900" height="900" loading="lazy" decoding="async"><h3>Hot cakes de avena</h3><p>Con plátano y miel<b>$115</b></p></a></li>
+        <li data-r style="--d:0.18s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/conchas.webp" srcset="../assets/images/fotos/p/conchas.webp 400w, ../assets/images/fotos/conchas.webp 900w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="900" height="900" loading="lazy" decoding="async"><h3>Concha</h3><p>Vainilla o chocolate<b>$28</b></p></a></li>
+        <li data-r style="--d:0s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/huevos.webp" srcset="../assets/images/fotos/p/huevos.webp 400w, ../assets/images/fotos/huevos.webp 560w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="560" height="560" loading="lazy" decoding="async"><h3>Huevos rancheros</h3><p>Salsa roja<b>$125</b></p></a></li>
+        <li data-r style="--d:0.06s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/taza.webp" srcset="../assets/images/fotos/p/taza.webp 400w, ../assets/images/fotos/taza.webp 560w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="560" height="560" loading="lazy" decoding="async"><h3>Latte de temporada</h3><p>Con especias<b>$75</b></p></a></li>
+        <li data-r style="--d:0.12s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/ensalada.webp" srcset="../assets/images/fotos/p/ensalada.webp 400w, ../assets/images/fotos/ensalada.webp 1200w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="1200" height="900" loading="lazy" decoding="async"><h3>Ensalada de la huerta</h3><p>Aderezo de limón<b>$135</b></p></a></li>
+        <li data-r style="--d:0.18s"><a href="cafe-aurora-menu.html"><img src="../assets/images/fotos/pay.webp" srcset="../assets/images/fotos/p/pay.webp 400w, ../assets/images/fotos/pay.webp 560w" sizes="(max-width: 860px) 44vw, 22vw" alt="" width="560" height="560" loading="lazy" decoding="async"><h3>Pastel de moras</h3><p>Crema y mora azul<b>$85</b></p></a></li>
+      </ul>
+    </section>
+
+    <section class="arma" id="arma" aria-labelledby="t-arma">
+      <div class="arma__taza" data-taza data-sabor="Canela"><svg viewBox="0 0 340 400" role="img" aria-label="Dibujo de tu café"><defs><clipPath id="taza"><path d="M62 92H278L262 306C260 330 246 342 222 342H118C94 342 80 330 78 306Z"/></clipPath></defs>
+        <g class="vapor" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path pathLength="100" d="M120 70c-18-22 18-34 0-60"/><path pathLength="100" d="M170 70c-18-22 18-34 0-60"/><path pathLength="100" d="M220 70c-18-22 18-34 0-60"/></g>
+        <g data-vaso><path class="oreja" d="M272 140h22c58 0 58 108-4 112h-24" fill="none" stroke="#FFF4EC" stroke-width="22"/><path d="M50 80H290L272 312C269 340 250 356 222 356H118C90 356 71 340 68 312Z" fill="#FFF4EC"/><g clip-path="url(#taza)"><rect x="40" y="90" width="260" height="256" fill="#F6E2D4"/><rect data-capa="espuma" x="40" y="92" width="260" height="256" fill="#FFF9F3"/><rect data-capa="leche" x="40" y="92" width="260" height="256" fill="#D9A679"/><rect data-capa="cafe" x="40" y="92" width="260" height="256" fill="#3A1A0E"/><g class="hielo" fill="#fff" fill-opacity=".42" stroke="#fff" stroke-opacity=".8" stroke-width="3"><rect x="92" y="120" width="54" height="54" rx="12" transform="rotate(-12 119 147)"/><rect x="178" y="112" width="58" height="58" rx="12" transform="rotate(14 207 141)"/><rect x="136" y="176" width="52" height="52" rx="12" transform="rotate(5 162 202)"/></g><g class="motas" fill="#8A4B22"><circle cx="112" cy="118" r="3.6"/><circle cx="146" cy="110" r="2.8"/><circle cx="176" cy="121" r="3.8"/><circle cx="208" cy="111" r="3"/><circle cx="236" cy="119" r="3.4"/><circle cx="128" cy="128" r="2.6"/><circle cx="192" cy="130" r="2.8"/></g></g></g></svg></div>
+      <div class="arma__p"><h2 class="titulo" id="t-arma">Arma tu café</h2><fieldset><legend>Empieza con</legend><div class="pildoras" data-t="base"><button type="button" value="Espresso" aria-pressed="false">Espresso</button><button type="button" value="De olla" aria-pressed="false">De olla</button><button type="button" value="Filtrado" aria-pressed="false">Filtrado</button><button type="button" value="Frío" aria-pressed="false">Frío</button></div></fieldset><fieldset><legend>Leche</legend><div class="pildoras" data-t="leche"><button type="button" value="Ninguna" aria-pressed="false">Ninguna</button><button type="button" value="Entera" aria-pressed="false">Entera</button><button type="button" value="Avena" aria-pressed="false">Avena</button><button type="button" value="Coco" aria-pressed="false">Coco</button></div></fieldset><fieldset><legend>Un toque de</legend><div class="pildoras" data-t="sabor"><button type="button" value="Natural" aria-pressed="false">Natural</button><button type="button" value="Canela" aria-pressed="false">Canela</button><button type="button" value="Vainilla" aria-pressed="false">Vainilla</button><button type="button" value="Piloncillo" aria-pressed="false">Piloncillo</button></div></fieldset><fieldset><legend>Tamaño</legend><div class="pildoras" data-t="tam"><button type="button" value="Chico" aria-pressed="false">Chico</button><button type="button" value="Mediano" aria-pressed="false">Mediano</button><button type="button" value="Grande" aria-pressed="false">Grande</button></div></fieldset>
+        <div class="arma__pie"><p aria-live="polite"><span data-taza-nombre></span><small data-taza-detalle></small></p><b data-taza-precio></b><button type="button" class="boton" data-taza-pedir>Agregar al pedido</button></div></div>
+    </section>
+
+    <section class="origen" data-origen aria-labelledby="t-ori">
+      <img src="../assets/images/fotos/cereza-cafe.webp" srcset="../assets/images/fotos/p/cereza-cafe.webp 400w, ../assets/images/fotos/cereza-cafe.webp 900w" sizes="(max-width: 860px) 90vw, 27vw" alt="Cerezas de café maduras en la planta" width="900" height="900" loading="lazy" decoding="async" data-r="foto">
+      <div data-r><h2 id="t-ori">De tres montañas a tu taza</h2><div class="pildoras" data-origenes role="group" aria-label="Origen"><button type="button" value="Coatepec" aria-pressed="true">Coatepec</button><button type="button" value="Pluma Hidalgo" aria-pressed="false">Pluma Hidalgo</button><button type="button" value="Soconusco" aria-pressed="false">Soconusco</button></div><div class="origen__l" aria-live="polite"><b data-o-lugar></b><p data-o-nota></p><small data-o-como></small></div></div>
+      <svg viewBox="-46 0 492 380" data-radar role="img" aria-label="Gráfica de sabor: cuerpo, acidez, dulzor, aroma y amargor"></svg>
+    </section>
+
+    <section class="sellos" id="sellos" aria-labelledby="t-sel">
+      <div data-r><h2 id="t-sel">El décimo va por la casa.</h2><p>Tu tarjeta vive en el celular: cada café suma un sello. Toca las tazas para probarla.</p></div>
+      <div class="tarjeta" data-r style="--d:.1s"><p class="tarjeta__t"><span>Café Aurora</span><span data-cuenta aria-live="polite">3 de 10</span></p><div class="tazas" data-tazas role="group" aria-label="Sellos"></div><p data-falta style="margin:0"></p></div>
+    </section>
+
+    <section class="agenda" id="agenda" aria-labelledby="t-age">
+      <div class="agenda__f" data-r><h2 class="titulo" id="t-age">Esta semana pasa algo</h2><img src="../assets/images/fotos/piano.webp" srcset="../assets/images/fotos/m/piano.webp 900w, ../assets/images/fotos/piano.webp 1200w" sizes="(max-width: 860px) 72vw, 36vw" alt="Piano vertical de madera junto a una mesa del café" width="1200" height="900" loading="lazy" decoding="async"></div>
+      <ul data-agenda></ul>
+    </section>
+
+    <section class="reserva" id="mesas" aria-labelledby="t-mes">
+      <div class="plano" data-plano role="group" aria-label="Plano del café: elige una mesa"></div>
+      <div class="reserva__c"><h2 id="t-mes">Escoge tu mesa</h2><div><span class="et" id="l-gente">¿Cuántos vienen?</span><div class="cuantos" role="group" aria-labelledby="l-gente"><button type="button" data-gente-mas="-1" aria-label="Una persona menos">−</button><b data-gente aria-live="polite">2</b><button type="button" data-gente-mas="1" aria-label="Una persona más">+</button></div></div>
+        <div class="pildoras" data-mesa-dia role="group" aria-label="Día"></div><div class="pildoras" data-mesa-hora role="group" aria-label="Hora"></div><p class="reserva__x" data-mesa-texto aria-live="polite"></p><button type="button" class="boton" data-mesa-ok disabled>Apartar esta mesa</button></div>
+    </section>
+
+    <section class="casa" id="casa" aria-labelledby="t-casa">
+      <img src="../assets/images/fotos/terraza.webp" srcset="../assets/images/fotos/m/terraza.webp 900w, ../assets/images/fotos/terraza.webp 1200w" sizes="(max-width: 860px) 72vw, 55vw" alt="Sillas naranjas en la terraza del café" width="1200" height="900" loading="lazy" decoding="async" data-r="foto">
+      <div data-r style="--d:.1s"><h2 id="t-casa">Pásale, hay sombra afuera</h2>
+        <div class="faq"><details name="casa" open><summary>Horario</summary><p>Lunes a viernes de 7:00 a 20:00, jueves hasta las 22:00. Sábado y domingo de 8:00 a 21:00.</p></details><details name="casa"><summary>¿Puedo trabajar aquí?</summary><p>Claro. Hay enchufes en la barra y en la mesa larga. Entre dos y cuatro pedimos dejar libres las mesas de cuatro.</p></details><details name="casa"><summary>¿Aceptan perros?</summary><p>En la terraza, siempre. Les damos agua y, si se portan bien, una galleta.</p></details><details name="casa"><summary>¿Cómo se paga?</summary><p>Con efectivo, tarjeta o desde el código de tu mesa.</p></details><details name="casa"><summary>¿Tienen opciones sin lácteos?</summary><p>Sí: leche de avena y de coco, y casi la mitad de la cocina. En el menú hay un filtro para verlas.</p></details></div></div>
+    </section>
+  </main>
+  <footer class="pie"><div class="pie__d"><p>Avenida de Ejemplo 48, Col. Centro.<br>Café Aurora es una marca ficticia: precios, eventos y dirección son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="cafe-aurora-menu.html">Menú</a><a href="cafe-aurora-grano.html">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav></div><strong aria-hidden="true">Café Aurora</strong></footer>
+  <dialog class="v hoja" id="v-pedido" aria-labelledby="t-ped"><div class="v__caja" tabindex="-1" autofocus><h2 id="t-ped">Tu pedido</h2>
+    <div data-arma><ul data-pedido-lista></ul><div class="hoja__pie"><div class="pildoras" data-donde role="group" aria-label="Dónde lo quieres"><button type="button" aria-pressed="true">Para llevar</button><button type="button" aria-pressed="false">En mi mesa</button></div><label class="campo" data-mesa-campo hidden>Número de mesa <input type="number" min="1" max="11" value="4" inputmode="numeric"></label><p><span>Total</span><b data-pedido-total>$0</b></p><button type="button" class="boton" data-pedido-pedir>Pedir (demostración)</button></div></div>
+    <div data-hecho hidden><div class="ticket" data-ticket role="status"></div><button type="button" class="boton" data-otro>Hacer otro pedido</button></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar pedido">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/cafe-aurora.js?v=16"></script>
+</body>
+</html>

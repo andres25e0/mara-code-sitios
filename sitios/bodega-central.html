@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bodega Central, distribuidora (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Sitio de ejemplo de una distribuidora ficticia, creado por Mara Code para mostrar cómo puede verse tu negocio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FF5A1F">
+  <link rel="icon" href="img/bodega-central.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/saira.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/bodega-central.css?v=16">
+</head>
+<body data-demo="inventario">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="bodega-central.html">Bodega Central</a>
+    <nav class="cab__menu" id="menu" aria-label="Bodega Central"><a href="bodega-central-catalogo.html">Catálogo</a><a href="bodega-central-cuenta.html">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav>
+    <a class="boton" href="bodega-central-catalogo.html">Mi pedido<b data-cuantas hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="carga">
+      <div class="carga__t"><h1 data-r>Surtimos tu tienda antes de que abras.</h1><p data-r style="--d:.08s">Abarrotes, bebidas y limpieza al mayoreo. Pide hoy antes de las seis y mañana temprano está en tu cortina.</p><div class="carga__b" data-r style="--d:.16s"><a class="boton" href="bodega-central-catalogo.html">Armar mi pedido</a><a class="boton boton--l" href="#rastreo">Rastrear uno</a></div></div>
+      <img src="../assets/images/fotos/montacargas.webp" alt="Montacargas rojo entre los racks de la bodega" width="900" height="900" fetchpriority="high">
+      <div class="camion"><label>Tu pedido, en cajas<input type="range" min="5" max="120" step="5" value="45" data-cajas aria-describedby="r-cam"></label><div class="caja" data-caja aria-hidden="true"></div><output id="r-cam" data-resultado aria-live="polite"></output></div>
+    </section>
+
+    <section class="rastreo" id="rastreo" data-rastreo aria-labelledby="t-ras">
+      <div class="rastreo__l"><h2 class="titulo" id="t-ras">¿Por dónde viene?</h2><form><label class="solo-lector" for="folio">Folio del pedido</label><input id="folio" data-folio type="text" value="BC-1042" autocomplete="off" maxlength="10"><button type="submit" class="boton">Rastrear</button></form><div class="teclas"><button type="button" data-folio-ej value="BC-1042" aria-pressed="true">BC-1042</button><button type="button" data-folio-ej value="BC-1043" aria-pressed="false">BC-1043</button><button type="button" data-folio-ej value="BC-1039" aria-pressed="false">BC-1039</button><button type="button" data-folio-ej value="BC-1051" aria-pressed="false">BC-1051</button></div>
+        <div class="etiqueta" aria-live="polite"><div class="etiqueta__a"><div><b data-e="folio">BC-1042</b><span data-e="estado"></span></div><div class="codigo" data-codigo aria-hidden="true"></div></div><dl><div><dt>Para</dt><dd data-e="quien"></dd></div><div><dt>Lleva</dt><dd data-e="cajas"></dd></div><div><dt data-e="hora-t">Llega</dt><dd data-e="hora"></dd></div></dl><ol class="etapas"><li data-etapa>Pedido</li><li data-etapa>Carga</li><li data-etapa>En camino</li><li data-etapa>Entregado</li></ol><p data-e="nota"></p></div></div>
+      <div class="rastreo__m"><svg viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrativo de la ruta de entrega"><g fill="#E6E9EC"><path d="M-10 -10H190V120H-10zM230 -10H450V120H230zM490 -10H700V120H490zM740 -10H910V120H740zM-10 165H190V300H-10zM230 165H450V300H230zM490 165H700V300H490zM740 165H910V300H740zM-10 345H190V470H-10zM230 345H450V470H230zM490 345H700V470H490zM740 345H910V470H740zM-10 515H190V610H-10zM230 515H450V610H230zM490 515H700V610H490zM740 515H910V610H740z"/></g><path d="M490 165H700V300H490z" fill="#BCD3B4"/><path d="M-10 60C160 40 250 560 420 540S700 420 920 560" fill="none" stroke="#B5D2E4" stroke-width="30" opacity=".7"/><path data-ruta d="M90 492V322H470V142H720V322H830V80" fill="none" stroke="#9AA3AB" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 24"/><path data-hecha d="M90 492V322H470V142H720V322H830V80" fill="none" stroke="#FF5A1F" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/><g><rect x="46" y="468" width="88" height="56" rx="6" fill="#101315"/><path d="M58 524V496h64v28" fill="#FF5A1F"/><path d="M830 94c-24-32-36-46-36-66a36 36 0 0 1 72 0c0 20-12 34-36 66z" fill="#101315"/><circle cx="830" cy="28" r="13" fill="#fff"/></g><g fill="#5D656D" font-family="Saira, sans-serif" font-size="17"><text x="36" y="452">Bodega</text><text x="744" y="152">Tu tienda</text><text x="552" y="240">Parque</text></g><g data-camion><rect x="-36" y="-17" width="50" height="34" rx="4" fill="#101315"/><rect x="16" y="-14" width="19" height="28" rx="5" fill="#FF5A1F"/><rect x="24" y="-10" width="6" height="20" rx="2" fill="#fff" opacity=".8"/></g></svg></div>
+    </section>
+
+    <section class="noche" data-noche aria-labelledby="t-noc">
+      <img src="../assets/images/fotos/bodega.webp" srcset="../assets/images/fotos/m/bodega.webp 900w, ../assets/images/fotos/bodega.webp 1800w" sizes="(max-width: 700px) 72vw, 100vw" alt="" width="1800" height="1200" loading="lazy" decoding="async">
+      <h2 class="titulo" id="t-noc">Mientras duermes, aquí hay movimiento</h2>
+      <div class="noche__g"><span class="noche__h" data-reloj>18:00</span><div class="noche__t" aria-live="polite"><h3 data-n="t"></h3><p data-n="p"></p></div><dl><div><dt>Cajas armadas</dt><dd data-n="cajas">0</dd></div><div><dt>Camiones fuera</dt><dd data-n="cam">0</dd></div></dl></div>
+      <div class="noche__c"><input type="range" min="0" max="840" value="0" data-hora aria-label="Hora de la noche"><div class="hitos"><button type="button" data-hito="0" style="--x:0.0%">18:00</button><button type="button" data-hito="180" style="--x:21.4%">21:00</button><button type="button" data-hito="630" style="--x:75.0%">04:30</button><button type="button" data-hito="720" style="--x:85.7%">06:00</button><button type="button" data-hito="840" style="--x:100.0%">08:00</button></div><button type="button" class="boton boton--n" data-andar>Ver pasar la noche</button></div>
+    </section>
+
+    <section class="gan" id="ganancia" data-ganancia aria-labelledby="t-gan">
+      <div><h2 class="titulo" id="t-gan" data-r>¿Cuánto te queda a ti?</h2><div class="gan__f"><label>Producto<select data-g="prod"></select></label><label>¿A cuánto lo vendes?<input type="number" min="0" step="0.5" inputmode="decimal" data-g="venta"></label><label>Compras <span data-g="n-t"></span><input type="range" min="1" max="20" value="3" data-g="n"></label><button type="button" class="boton" data-g="agregar" style="justify-self:start">Agregar a mi pedido</button></div></div>
+      <div class="gan__r" aria-live="polite"><p>Ganas en total</p><b data-g="total"></b><dl><div><dt>Te cuesta</dt><dd data-g="costo"></dd></div><div><dt>Por pieza ganas</dt><dd data-g="pieza"></dd></div><div><dt>Margen</dt><dd data-g="pct"></dd></div></dl><i><span data-g="barra"></span></i><p data-g="txt"></p></div>
+    </section>
+
+    <section class="rutas" id="rutas" aria-labelledby="t-rut"><div class="rutas__t" data-r><h2 class="titulo" id="t-rut">Qué día pasamos</h2><p data-ruta-txt aria-live="polite"></p></div><div class="tablar"><table data-rutas></table></div></section>
+
+    <section class="alta" id="alta" data-alta aria-labelledby="t-alt">
+      <img src="../assets/images/fotos/empaque.webp" srcset="../assets/images/fotos/m/empaque.webp 900w, ../assets/images/fotos/empaque.webp 1200w" sizes="(max-width: 860px) 72vw, 50vw" alt="Persona cerrando una caja de cartón sobre una mesa" width="1200" height="900" loading="lazy" decoding="async">
+      <div class="alta__c"><h2 class="titulo" id="t-alt">Hazte cliente</h2><div class="alta__m" aria-hidden="true"><i data-marca></i><i data-marca></i><i data-marca></i></div>
+        <div data-paso><h3>¿Qué negocio tienes?</h3><div class="teclas" data-tipo role="group" aria-label="Tipo de negocio"><button type="button" value="Tienda de barrio" aria-pressed="false">Tienda de barrio</button><button type="button" value="Minisúper" aria-pressed="false">Minisúper</button><button type="button" value="Fonda o restaurante" aria-pressed="false">Fonda o restaurante</button><button type="button" value="Escuela u oficina" aria-pressed="false">Escuela u oficina</button><button type="button" value="Otro" aria-pressed="false">Otro</button></div></div>
+        <div data-paso hidden><h3>¿Cuánto compras, más o menos?</h3><label><b data-alta-n></b><input type="range" min="5" max="200" step="5" value="20" data-vol></label></div>
+        <div data-paso hidden><h3>¿Por dónde estás?</h3><div class="teclas" data-zona role="group" aria-label="Zona"><button type="button" value="Centro" aria-pressed="true">Centro</button><button type="button" value="Norte" aria-pressed="false">Norte</button><button type="button" value="Jardines" aria-pressed="false">Jardines</button><button type="button" value="Poniente" aria-pressed="false">Poniente</button><button type="button" value="La Loma" aria-pressed="false">La Loma</button><button type="button" value="Carretera" aria-pressed="false">Carretera</button></div></div>
+        <div data-paso hidden><h3>Te toca esta lista de precios</h3><div data-alta-fin></div><div class="alta__b"><a class="boton" href="bodega-central-catalogo.html">Ver el catálogo</a><button type="button" class="boton boton--l" data-denuevo>Empezar de nuevo</button></div></div>
+        <div class="alta__b"><button type="button" class="boton boton--l" data-atras hidden>Atrás</button><button type="button" class="boton" data-sig>Siguiente</button></div></div>
+    </section>
+
+    <section class="dudas" aria-labelledby="t-dud"><h2 class="titulo" id="t-dud" data-r>Antes de tu primer pedido</h2><div class="faq"><details name="duda"><summary>¿Hay compra mínima?</summary><p>No. Pero desde $3,000 la entrega no te cuesta; debajo de eso son $120.</p></details><details name="duda"><summary>¿Venden por pieza?</summary><p>Solo por caja cerrada. Así el precio baja y nada llega abierto.</p></details><details name="duda"><summary>¿Cómo funcionan los descuentos?</summary><p>Son por producto: con 5 cajas del mismo bajas 3 %, y con 10 bajas 6 %. Se aplican solos en la hoja de pedido.</p></details><details name="duda"><summary>¿Y si falta algo en la entrega?</summary><p>Se anota en el celular del chofer antes de firmar y se te abona el mismo día.</p></details><details name="duda"><summary>¿Dan crédito?</summary><p>Después de tres pedidos pagados, con ocho días para liquidar.</p></details></div></section>
+  </main>
+  <footer class="pie"><div class="cinta" aria-hidden="true"></div><div class="pie__i"><strong aria-hidden="true">Bodega Central</strong><div class="pie__d"><p>Parque Industrial de Ejemplo, nave 4. Pedidos de lunes a sábado, hasta las 18:00.<br>Bodega Central es una marca ficticia: productos, precios y folios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="bodega-central-catalogo.html">Catálogo</a><a href="bodega-central-cuenta.html">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav></div></div></footer>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/bodega-central.js?v=16"></script>
+</body>
+</html>

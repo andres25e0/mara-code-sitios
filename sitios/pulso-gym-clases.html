@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Horario de Pulso Gym (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Horario de clases de un gimnasio ficticio, creado por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#D4F55E">
+  <link rel="icon" href="img/pulso-gym.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/anybody.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/familjen-grotesk.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/pulso-gym.css?v=16">
+</head>
+<body data-demo="membresias">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca ancho" href="pulso-gym.html">Pulso Gym</a>
+    <nav class="cab__menu" id="menu" aria-label="Pulso Gym"><a href="pulso-gym-clases.html" aria-current="page">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html">Inscríbete</a></nav>
+    <a class="boton" href="pulso-gym-clases.html#mi-semana">Mi semana<b data-mias hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="hor" aria-labelledby="t-hor">
+      <div class="hor__t"><h1 id="t-hor">Clases</h1><p>Entre más oscuro, más pesada la clase. Toca una para ver de qué va y apartar tu lugar.</p></div>
+      <div class="hor__f"><div class="teclas" data-tipos data-fi="tipo" role="group" aria-label="Tipo de clase"></div><div class="teclas" data-fi="int" role="group" aria-label="Intensidad"><button type="button" value="0" aria-pressed="true">Cualquier nivel</button><button type="button" value="1" aria-pressed="false">Tranquilas</button><button type="button" value="2" aria-pressed="false">Pesadas</button></div><div class="teclas" data-fi="turno" role="group" aria-label="Horario"><button type="button" value="todo" aria-pressed="true">Todo el día</button><button type="button" value="manana" aria-pressed="false">Mañana</button><button type="button" value="tarde" aria-pressed="false">Tarde</button></div><p data-clases-n aria-live="polite"></p></div>
+      <div class="teclas dia-tel" data-dia-tel role="group" aria-label="Día"></div>
+      <div class="ho" data-horario></div>
+      <aside class="mi" id="mi-semana" aria-labelledby="t-mi"><div><h2 id="t-mi">Mi semana</h2><div class="mi__m"><b data-mi-min>0 min</b><i><span data-mi-int style="display:block;transform:scaleX(0)"></span></i><span data-mi-txt></span></div></div><ul data-mi-lista></ul><div class="mi__b"><button type="button" class="boton boton--lima" data-mi-cal disabled>Pasarla a mi calendario</button><button type="button" data-mi-borrar hidden>Soltar todas</button></div></aside>
+    </section>
+  </main>
+  <footer class="pie"><p class="ancho" aria-hidden="true">Nos vemos en el piso</p><div class="pie__d"><p>Boulevard de Ejemplo 300. Lunes a viernes de 6:00 a 22:00, sábado de 7:00 a 15:00.<br>Pulso Gym es una marca ficticia: personas, precios y horarios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="pulso-gym-clases.html">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html">Inscríbete</a></nav></div></footer>
+  <dialog class="v ficha" id="v-clase" aria-labelledby="t-vc"><div class="v__caja" tabindex="-1" autofocus><div class="vc"><h2 id="t-vc" data-k="tit"></h2><p class="vc__c" data-k="cuando"></p><p data-k="txt"></p><dl><div><dt>La da</dt><dd data-k="coach"></dd></div><div><dt>Intensidad</dt><dd data-k="int"></dd></div></dl><div class="vc__b"><span data-k="lug"></span><i><span data-k="barra"></span></i></div><div data-k="btn"></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/pulso-gym.js?v=16"></script>
+</body>
+</html>

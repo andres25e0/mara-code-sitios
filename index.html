@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitios de ejemplo de Mara Code</title>
+  <meta name="description" content="Siete sitios web de ejemplo con marcas ficticias, hechos con HTML, CSS y JavaScript.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: 'Google Sans Flex'; src: url('assets/fonts/google-sans-flex.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+    * { box-sizing: border-box; margin: 0; }
+    body { font: 400 17px/1.55 'Google Sans Flex', system-ui, sans-serif; color: #141216; background: #fff; padding: clamp(28px, 6vw, 88px) clamp(18px, 4vw, 64px); }
+    header { max-width: 860px; margin-bottom: clamp(32px, 5vw, 72px); }
+    h1, h2 { font-weight: 420; font-variation-settings: 'ROND' 100; letter-spacing: -.035em; text-wrap: balance; }
+    h1 { font-size: clamp(2.4rem, 6vw, 5rem); line-height: 1; margin-bottom: 20px; }
+    header p { font-size: 1.2rem; color: #4b474f; max-width: 58ch; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 28px 18px; }
+    a { color: inherit; text-decoration: none; display: block; }
+    .f { display: block; height: 380px; border-radius: 26px; overflow: hidden; box-shadow: 0 0 0 1px rgb(20 18 22 / .08); transition: border-radius .4s; }
+    .f img { display: block; width: 100%; height: auto; transition: transform 1.1s cubic-bezier(.16, 1, .3, 1); }
+    a:hover .f { border-radius: 44px; }
+    h2 { font-size: 1.5rem; line-height: 1.2; margin-top: 16px; }
+    li p { color: #6b666f; }
+    a:focus-visible { outline: 3px solid #7a1f4f; outline-offset: 5px; border-radius: 26px; }
+    footer { margin-top: 72px; color: #6b666f; } footer a { display: inline; text-decoration: underline; text-underline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Siete sitios para abrir y desarmar.</h1>
+    <p>Marcas ficticias creadas por Mara Code. Entra, usa sus herramientas y revisa cómo están hechos.</p>
+  </header>
+  <main><ul>
+    <li><a href="sitios/pulso-gym.html"><span class="f" style="background:#D4F55E"><img src="assets/images/sitios/pulso-gym.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Pulso Gym</h2><p>Gimnasio</p></a></li>
+    <li><a href="sitios/cafe-aurora.html"><span class="f" style="background:#FFD9BF"><img src="assets/images/sitios/cafe-aurora.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Café Aurora</h2><p>Cafetería</p></a></li>
+    <li><a href="sitios/casa-navaja.html"><span class="f" style="background:#12100E"><img src="assets/images/sitios/casa-navaja.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Casa Navaja</h2><p>Barbería</p></a></li>
+    <li><a href="sitios/bodega-central.html"><span class="f" style="background:#FF5A1F"><img src="assets/images/sitios/bodega-central.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Bodega Central</h2><p>Distribuidora</p></a></li>
+    <li><a href="sitios/mercado-alba.html"><span class="f" style="background:#F1F6E4"><img src="assets/images/sitios/mercado-alba.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Mercado Alba</h2><p>Tienda de alimentos</p></a></li>
+    <li><a href="sitios/clinica-nacar.html"><span class="f" style="background:#0B5563"><img src="assets/images/sitios/clinica-nacar.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Clínica Nácar</h2><p>Clínica dental</p></a></li>
+    <li><a href="sitios/estudio-rivera/index.html"><span class="f" style="background:#E8F0FE"><img src="assets/images/sitios/estudio-rivera.webp" width="1024" height="2080" alt="" loading="lazy"></span><h2>Estudio Rivera</h2><p>Despacho de arquitectura</p></a></li>
+  </ul></main>
+  <footer>Código con licencia MIT. Fotografías y tipografías: <a href="CREDITOS.md">créditos</a>.</footer>
+</body>
+</html>

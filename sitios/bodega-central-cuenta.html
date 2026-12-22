@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mi cuenta en Bodega Central (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Portal de clientes de una distribuidora ficticia, creado por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FF5A1F">
+  <link rel="icon" href="img/bodega-central.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/saira.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/bodega-central.css?v=16">
+</head>
+<body data-demo="inventario">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="bodega-central.html">Bodega Central</a>
+    <nav class="cab__menu" id="menu" aria-label="Bodega Central"><a href="bodega-central-catalogo.html">Catálogo</a><a href="bodega-central-cuenta.html" aria-current="page">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav>
+    <a class="boton" href="bodega-central-catalogo.html">Mi pedido<b data-cuantas hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <div class="cinta" aria-hidden="true"></div>
+    <section class="cta" data-cuenta aria-labelledby="t-cta">
+      <div class="cta__t"><div><p class="cta__e">Cuenta de demostración · cliente 0000</p><h1 id="t-cta">Abarrotes de Ejemplo</h1></div><p>Así ve un cliente su cuenta: pedidos, crédito y lo que más compra. Todo es de muestra y no hace falta contraseña.</p></div>
+      <div class="kpis">
+        <div class="kpi"><span>Crédito disponible</span><b data-k="disp"></b><div class="medidor" aria-hidden="true"><i data-k="barra"></i></div><small data-k="credito"></small></div>
+        <div class="kpi"><span>Por pagar</span><b data-k="debe"></b><small data-k="vence"></small></div>
+        <div class="kpi"><span>Compras del año</span><b data-k="anio"></b><small data-k="ahorro"></small></div>
+      </div>
+      <div class="cta__g">
+        <section class="graf" aria-labelledby="t-graf"><h2 id="t-graf">Compras por mes</h2><svg data-graf viewBox="0 0 640 280" role="img"></svg><p data-graf-t></p></section>
+        <section class="top" aria-labelledby="t-top"><h2 id="t-top">Lo que más pides</h2><ol data-top></ol><a class="boton boton--n" href="bodega-central-catalogo.html">Hacer un pedido</a></section>
+      </div>
+      <section class="hist" aria-labelledby="t-hist"><div class="hist__t"><h2 id="t-hist">Tus pedidos</h2><div class="teclas" data-h-filtro role="group" aria-label="Filtrar pedidos"><button type="button" value="todos" aria-pressed="true">Todos</button><button type="button" value="ruta" aria-pressed="false">En camino</button><button type="button" value="pagar" aria-pressed="false">Por pagar</button><button type="button" value="entregado" aria-pressed="false">Pagados</button></div><label class="hist__b"><span class="solo-lector">Buscar folio o producto</span><input type="search" data-h-buscar placeholder="Folio o producto" autocomplete="off"></label></div>
+        <div class="hist__tabla"><table><thead><tr><th scope="col">Folio</th><th scope="col">Fecha</th><th scope="col">Cajas</th><th scope="col">Total</th><th scope="col">Estado</th><td></td></tr></thead><tbody data-h-filas></tbody></table></div><p class="hist__n" data-h-n aria-live="polite"></p></section>
+    </section>
+  </main>
+  <footer class="pie"><div class="cinta" aria-hidden="true"></div><div class="pie__i"><strong aria-hidden="true">Bodega Central</strong><div class="pie__d"><p>Parque Industrial de Ejemplo, nave 4. Pedidos de lunes a sábado, hasta las 18:00.<br>Bodega Central es una marca ficticia: productos, precios y folios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="bodega-central-catalogo.html">Catálogo</a><a href="bodega-central-cuenta.html">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav></div></div></footer>
+  <dialog class="v ficha" id="v-folio" aria-labelledby="t-fol"><div class="v__caja" tabindex="-1" autofocus><div class="fol"><h2 id="t-fol" data-f="folio"></h2><p data-f="info"></p><div class="fol__t"><table><thead><tr><th scope="col">Producto</th><th scope="col">Cajas</th><th scope="col">Importe</th></tr></thead><tbody data-f="lineas"></tbody><tfoot><tr><th scope="row" colspan="2">Total</th><td data-f="total"></td></tr></tfoot></table></div><div class="fol__b"><button type="button" class="boton boton--n" data-f-repetir>Repetir este pedido</button><a class="boton boton--l" href="bodega-central.html#rastreo" data-f-rastrear>Rastrearlo</a><button type="button" class="boton boton--l" data-f-bajar>Descargar comprobante</button></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/bodega-central.js?v=16"></script>
+</body>
+</html>

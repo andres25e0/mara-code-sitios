@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Menú de Café Aurora (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Menú completo de una cafetería ficticia, creado por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFD9BF">
+  <link rel="icon" href="img/cafe-aurora.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/bricolage-grotesque-opsz.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/cafe-aurora.css?v=16">
+</head>
+<body data-demo="menu">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="cafe-aurora.html">Café Aurora</a>
+    <nav class="cab__menu" id="menu" aria-label="Café Aurora"><a href="cafe-aurora-menu.html" aria-current="page">Menú</a><a href="cafe-aurora-grano.html">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav>
+    <button type="button" class="mi-pedido" data-abrir="v-pedido" data-pedido-boton aria-label="Ver pedido">Pedido<b data-pedido-n>0</b></button><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="carta"><div class="carta__t"><h1>Menú</h1><label class="buscar"><span class="solo-lector">Buscar en el menú</span><input type="search" data-buscar placeholder="Busca canela, huevo, plátano…" autocomplete="off"></label></div>
+      <div class="carta__f"><div class="pildoras" role="group" aria-label="Filtros"><button type="button" data-f="v" aria-pressed="false">Vegetariano</button><button type="button" data-f="l" aria-pressed="false">Sin lácteos</button><button type="button" data-f="p" aria-pressed="false">Que no pique</button></div><p data-menu-n aria-live="polite"></p></div></section>
+    <nav class="cats" data-cats aria-label="Secciones del menú"></nav>
+    <div class="lista" data-menu-lista></div>
+    <p data-menu-nada hidden style="padding:30px var(--m) 70px;font-size:1.3rem">No encontramos nada así. <button type="button" class="enlace" data-menu-limpiar>Ver todo el menú</button></p>
+  </main>
+  <footer class="pie"><div class="pie__d"><p>Avenida de Ejemplo 48, Col. Centro.<br>Café Aurora es una marca ficticia: precios, eventos y dirección son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="cafe-aurora-menu.html">Menú</a><a href="cafe-aurora-grano.html">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav></div><strong aria-hidden="true">Café Aurora</strong></footer>
+  <dialog class="v hoja" id="v-pedido" aria-labelledby="t-ped"><div class="v__caja" tabindex="-1" autofocus><h2 id="t-ped">Tu pedido</h2>
+    <div data-arma><ul data-pedido-lista></ul><div class="hoja__pie"><div class="pildoras" data-donde role="group" aria-label="Dónde lo quieres"><button type="button" aria-pressed="true">Para llevar</button><button type="button" aria-pressed="false">En mi mesa</button></div><label class="campo" data-mesa-campo hidden>Número de mesa <input type="number" min="1" max="11" value="4" inputmode="numeric"></label><p><span>Total</span><b data-pedido-total>$0</b></p><button type="button" class="boton" data-pedido-pedir>Pedir (demostración)</button></div></div>
+    <div data-hecho hidden><div class="ticket" data-ticket role="status"></div><button type="button" class="boton" data-otro>Hacer otro pedido</button></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar pedido">×</button></dialog>
+  <dialog class="v ficha" id="v-platillo" aria-labelledby="t-pla"><div class="v__caja" tabindex="-1" autofocus><div class="fp" data-fi="caja"><div data-fi="foto"></div><div class="fp__t"><h2 id="t-pla" data-fi="nombre"></h2><p data-fi="desc"></p><small data-fi="tags"></small><div data-fi="ops"></div><div><label for="nota">¿Algo que debamos saber?</label><input id="nota" data-fi="nota" type="text" maxlength="80" placeholder="Sin cebolla, la salsa aparte…" autocomplete="off"></div><div class="fp__b"><b data-fi="precio" aria-live="polite"></b><button type="button" class="boton" data-fi="agregar">Agregar al pedido</button></div></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/cafe-aurora.js?v=16"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Casa Navaja, barbería (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Sitio de ejemplo de una barbería ficticia, creado por Mara Code para mostrar cómo puede verse tu negocio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#12100E">
+  <link rel="icon" href="img/casa-navaja.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/barlow-condensed-800.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/albert-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/casa-navaja.css?v=16">
+</head>
+<body data-demo="citas">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca rotulo" href="casa-navaja.html">Casa Navaja</a>
+    <nav class="cab__menu" id="menu" aria-label="Casa Navaja"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html">Estilos</a><a href="casa-navaja-regalo.html">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav>
+    <a class="boton" href="casa-navaja.html#reserva">Reservar</a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="portada">
+      <img class="portada__foto" src="../assets/images/fotos/barberia.webp" srcset="../assets/images/fotos/m/barberia.webp 900w, ../assets/images/fotos/barberia.webp 1800w" sizes="(max-width: 700px) 72vw, 66vw" alt="" width="1800" height="1200" fetchpriority="high">
+      <div class="portada__txt" data-r><p class="luz" data-estado>Lunes a sábado</p><p>Cortes clásicos, navaja libre y toalla caliente. Una silla, un barbero y el tiempo que haga falta.</p><div class="portada__btns"><a class="boton" href="#reserva">Aparta tu silla</a><span data-libre></span></div></div>
+      <h1 data-r style="--d:.12s">Casa Navaja</h1>
+    </section>
+    <div class="poste" aria-hidden="true"></div>
+
+    <section class="carta" id="servicios" aria-labelledby="t-serv">
+      <div class="carta__t" data-r><h2 class="grande" id="t-serv">La carta</h2><p>Precio cerrado, sin sorpresas al final. Todos los servicios incluyen lavado y bebida.</p></div>
+      <ul data-carta>
+        <li data-r><a class="fila" href="#reserva" data-servicio="Corte clásico" data-foto="../assets/images/fotos/p/corte-maquina.webp"><h3>Corte clásico</h3><p>Tijera y máquina, lavado y peinado. 30 minutos.</p><b>$180</b></a></li>
+        <li data-r><a class="fila" href="#reserva" data-servicio="Corte + barba" data-foto="../assets/images/fotos/p/barberia.webp"><h3>Corte + barba</h3><p>Corte completo y barba con toalla caliente. 45 minutos.</p><b>$260</b></a></li>
+        <li data-r><a class="fila" href="#reserva" data-servicio="Arreglo de barba" data-foto="../assets/images/fotos/p/navaja.webp"><h3>Arreglo de barba</h3><p>Perfilado a navaja, rebajado y aceite. 30 minutos.</p><b>$150</b></a></li>
+        <li data-r><a class="fila" href="#reserva" data-servicio="Corte infantil" data-foto="../assets/images/fotos/p/tijeras.webp"><h3>Corte infantil</h3><p>Para menores de 12 años, con paciencia incluida.</p><b>$150</b></a></li>
+        <li class="carta__foto" data-carta-foto aria-hidden="true"><img src="../assets/images/fotos/p/corte-maquina.webp" alt="" width="400" height="400" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <section class="prob" id="probador" data-probador aria-labelledby="t-prob">
+      <div class="prob__cara"><div data-cara role="img" aria-label="Dibujo del corte elegido" style="display:contents"></div><button type="button" class="boton" data-azar>Sorpréndeme</button></div>
+      <div class="prob__panel">
+        <h2 id="t-prob">Pruébatelo antes de cortarlo</h2>
+        <div><label for="r-arriba">Largo de arriba</label><input id="r-arriba" type="range" min="0" max="10" step="1" data-c="arriba"></div>
+        <fieldset><legend>Peinado</legend><div class="opciones" data-c="forma" role="group" aria-label="forma"><button type="button" value="atras" aria-pressed="false">Atrás</button><button type="button" value="lado" aria-pressed="false">De lado</button><button type="button" value="fleco" aria-pressed="false">Fleco</button><button type="button" value="rizo" aria-pressed="false">Rizado</button></div></fieldset>
+        <fieldset><legend>Lados</legend><div class="opciones" data-c="lados" role="group" aria-label="lados"><button type="button" value="0" aria-pressed="false">Al ras</button><button type="button" value="1" aria-pressed="false">Cortos</button><button type="button" value="2" aria-pressed="false">Medios</button><button type="button" value="3" aria-pressed="false">Largos</button></div></fieldset>
+        <fieldset><legend>Barba</legend><div class="opciones" data-c="barba" role="group" aria-label="barba"><button type="button" value="0" aria-pressed="false">Sin barba</button><button type="button" value="1" aria-pressed="false">Tres días</button><button type="button" value="2" aria-pressed="false">Corta</button><button type="button" value="3" aria-pressed="false">Larga</button></div></fieldset>
+        <p class="prob__receta" data-receta aria-live="polite"></p>
+        <div class="prob__pie"><span>Retócalo cada<b data-cada></b></span><span>En casa, al día<b data-diario></b></span><span><span data-serv></span><b data-precio></b></span></div>
+        <div class="prob__btns"><button type="button" class="boton" data-pedir>Pedir este corte</button><button type="button" class="boton boton--linea" data-copiar>Copiar la receta</button></div>
+      </div>
+    </section>
+
+    <section class="ritual" data-ritual aria-labelledby="t-rit">
+      <div class="ritual__fijo">
+        <div class="ritual__fotos" aria-hidden="true"><img class="va" src="../assets/images/fotos/tijeras.webp" srcset="../assets/images/fotos/m/tijeras.webp 900w, ../assets/images/fotos/tijeras.webp 1400w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="1400" height="1100" loading="lazy" decoding="async" data-escena><img src="../assets/images/fotos/corte-maquina.webp" srcset="../assets/images/fotos/m/corte-maquina.webp 900w, ../assets/images/fotos/corte-maquina.webp 1200w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="1200" height="900" loading="lazy" decoding="async" data-escena><img src="../assets/images/fotos/navaja.webp" srcset="../assets/images/fotos/p/navaja.webp 400w, ../assets/images/fotos/navaja.webp 900w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="900" height="900" loading="lazy" decoding="async" data-escena><img src="../assets/images/fotos/barberia.webp" srcset="../assets/images/fotos/m/barberia.webp 900w, ../assets/images/fotos/barberia.webp 1800w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="1800" height="1200" loading="lazy" decoding="async" data-escena></div>
+        <div class="ritual__txt"><h2 id="t-rit">Sin prisa, con filo</h2>
+          <div class="ritual__paso va" data-paso><h3>Platicamos</h3><div><p>Antes de tocar nada vemos tu cabello en seco: remolinos, entradas y cómo lo peinas de verdad entre semana.</p></div></div>
+          <div class="ritual__paso" data-paso><h3>Cortamos</h3><div><p>Máquina para los lados, tijera para arriba. Revisamos con espejo dos veces, no una.</p></div></div>
+          <div class="ritual__paso" data-paso><h3>Afilamos</h3><div><p>Hoja nueva, espuma tibia y navaja para el contorno. Se abre frente a ti.</p></div></div>
+          <div class="ritual__paso" data-paso><h3>Rematamos</h3><div><p>Toalla caliente, loción y un consejo corto para que mañana te quede igual.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="gente" id="barberos" aria-labelledby="t-gen">
+      <h2 class="grande" id="t-gen" data-r>Elige a tu barbero</h2>
+      <ul>
+        <li data-r style="--d:0s"><div><h3>Beto</h3></div><div><small>Martes a sábado</small><p>Desvanecidos y contornos. Si te gusta que se note la línea, es con él.</p></div><a href="#reserva" data-barbero="Beto">Reservar con Beto</a></li>
+        <li data-r style="--d:0.08s"><div><h3>Nacho</h3></div><div><small>Todos los días menos miércoles</small><p>Tijera clásica, cabello largo y canas. Trabaja despacio a propósito.</p></div><a href="#reserva" data-barbero="Nacho">Reservar con Nacho</a></li>
+        <li data-r style="--d:0.16s"><div><h3>Samuel</h3></div><div><small>Lunes a viernes</small><p>Barba y navaja. También el más paciente con los niños.</p></div><a href="#reserva" data-barbero="Samuel">Reservar con Samuel</a></li>
+      </ul>
+    </section>
+
+    <section class="reserva" id="reserva" data-reserva aria-labelledby="t-res">
+      <div data-controles>
+        <h2 id="t-res" data-r>Aparta tu silla</h2>
+        <fieldset><legend>Servicio</legend><div class="fichas" data-g="servicio"></div></fieldset>
+        <fieldset><legend>Día</legend><div class="fichas" data-g="dia"></div></fieldset>
+        <fieldset><legend>Barbero</legend><div class="fichas" data-g="barbero"></div></fieldset>
+        <fieldset><legend>Hora</legend><div class="fichas" data-g="hora"></div></fieldset>
+        <fieldset><legend>¿Te llevas algo?</legend><div class="fichas" data-g="extras"></div></fieldset>
+        <label for="nombre">¿A nombre de quién?</label><input id="nombre" data-nombre type="text" autocomplete="off" maxlength="40" placeholder="Tu nombre">
+      </div>
+      <aside class="boleto" data-boleto aria-label="Resumen de tu cita">
+        <span class="boleto__sello" aria-hidden="true">Apartada</span>
+        <p class="boleto__e" data-estado-cita>Tu cita</p><h3 data-b="servicio"></h3>
+        <dl><div><dt>Día</dt><dd data-b="dia"></dd></div><div><dt>Hora</dt><dd data-b="hora"></dd></div><div><dt>Barbero</dt><dd data-b="barbero"></dd></div></dl>
+        <p class="boleto__n" data-b="nombre"></p><p class="boleto__n" data-b="corte" hidden></p><p class="boleto__n" data-b="extras" hidden></p>
+        <div class="boleto__t"><span>Total, pagas aquí</span><b data-b="total"></b></div>
+        <button type="button" class="boton" data-confirmar>Confirmar</button>
+        <div class="boleto__fin" data-listo hidden><button type="button" class="boton" data-calendario>Guardar en mi calendario</button><button type="button" class="boton boton--linea" data-cambiar>Cambiar o cancelar</button></div>
+      </aside>
+    </section>
+
+    <section class="dudas" aria-labelledby="t-dud">
+      <h2 id="t-dud" data-r>Antes de sentarte</h2>
+      <div class="faq" data-r><details name="duda"><summary>¿Puedo llegar sin cita?</summary><p>Sí, si hay una silla libre. Entre semana por la mañana casi siempre hay lugar; los viernes y sábados conviene apartar.</p></details><details name="duda"><summary>¿Y si llego tarde?</summary><p>Te esperamos diez minutos. Después pasamos al siguiente y te buscamos el próximo hueco del día.</p></details><details name="duda"><summary>¿Cómo se paga?</summary><p>En el local, con efectivo, tarjeta o transferencia. Para apartar no pedimos anticipo.</p></details><details name="duda"><summary>¿Atienden cabello rizado?</summary><p>Claro. Lo cortamos en seco para respetar la forma del rizo; avísanos al reservar y apartamos quince minutos más.</p></details><details name="duda"><summary>¿Desinfectan la herramienta?</summary><p>Después de cada persona. La hoja de navaja siempre es nueva y se abre frente a ti.</p></details></div>
+    </section>
+
+    <section class="visita" id="visita" aria-labelledby="t-vis">
+      <div class="visita__mapa"><svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrativo: Casa Navaja está frente a la plaza, entre la calle del Reloj y la calle de Ejemplo"><g fill="#3A302A"><path d="M-20 40H210V190H-20zM250 -20H470V190H250zM510 -20H820V130H510zM-20 235H210V400H-20zM510 175H820V330H510zM510 372H820V560H510zM-20 442H210V560H-20zM250 442H470V560H250z"/></g><path d="M250 235H470V400H250z" fill="#39452F"/><circle cx="360" cy="317" r="34" fill="none" stroke="#5E7050" stroke-width="10"/><g fill="#8C7B6C" font-family="Albert Sans, sans-serif" font-size="17"><text x="264" y="222">Calle de Ejemplo</text><text x="318" y="390">Plaza</text><text transform="translate(497 350) rotate(-90)">Calle del Reloj</text></g><g><path d="M392 186c-30-40-44-56-44-80a44 44 0 0 1 88 0c0 24-14 40-44 80z" fill="#EE8450"/><path d="M378 96l28 22m0-22l-28 22" stroke="#12100E" stroke-width="6" stroke-linecap="round"/></g></svg></div>
+      <div class="visita__txt"><h2 id="t-vis">Frente a la plaza</h2><p>Calle de Ejemplo 12, Col. Centro. Hay estacionamiento a la vuelta y puedes dejar la bici adentro.</p>
+        <dl data-horario><div data-d="1,2,3"><dt>Lunes a miércoles</dt><dd>10:00 – 19:00</dd></div><div data-d="4,5"><dt>Jueves y viernes</dt><dd>10:00 – 20:00</dd></div><div data-d="6"><dt>Sábado</dt><dd>10:00 – 18:00</dd></div><div data-d="0"><dt>Domingo</dt><dd>Cerrado</dd></div></dl>
+        <p class="luz" data-estado style="margin:0">Lunes a sábado</p></div>
+    </section>
+  </main>
+  <footer class="pie"><p class="rotulo">Nos vemos<br>en la silla</p><nav aria-label="Pie"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html">Estilos</a><a href="casa-navaja-regalo.html">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav><p>Casa Navaja es una marca ficticia: nombres, precios y dirección son de muestra. Sitio creado por Mara Code.</p></footer>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/casa-navaja.js?v=16"></script>
+</body>
+</html>

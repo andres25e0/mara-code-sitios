@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estilos de Casa Navaja (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Catálogo de cortes de una barbería ficticia, creado por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#12100E">
+  <link rel="icon" href="img/casa-navaja.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/barlow-condensed-800.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/albert-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/casa-navaja.css?v=16">
+</head>
+<body data-demo="citas">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca rotulo" href="casa-navaja.html">Casa Navaja</a>
+    <nav class="cab__menu" id="menu" aria-label="Casa Navaja"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html" aria-current="page">Estilos</a><a href="casa-navaja-regalo.html">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav>
+    <a class="boton" href="casa-navaja.html#reserva">Reservar</a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="ests" aria-labelledby="t-est">
+      <div class="ests__t"><h1 id="t-est" data-r>Diez<br>cortes</h1><p data-r style="--d:.08s">Toca uno para ver cómo pedirlo, cada cuánto hay que retocarlo y cuánto tiempo te va a quitar en las mañanas.</p></div>
+      <div class="ests__f"><div class="filtro" data-filtro="largo" role="group" aria-label="Largo"><button type="button" value="todos" aria-pressed="true">Todos</button><button type="button" value="corto" aria-pressed="false">Cortos</button><button type="button" value="medio" aria-pressed="false">Medios</button><button type="button" value="largo" aria-pressed="false">Largos</button></div>
+        <div class="filtro" data-filtro="barba" role="group" aria-label="Barba"><button type="button" value="todos" aria-pressed="true">Con o sin barba</button><button type="button" value="con" aria-pressed="false">Con barba</button><button type="button" value="sin" aria-pressed="false">Sin barba</button></div><p data-cuantos aria-live="polite"></p></div>
+      <ul class="estilos" data-estilos></ul>
+      <p data-nada hidden style="padding:50px 0">No tenemos uno así en la pared, pero lo armamos contigo. <a href="casa-navaja.html#probador" style="text-decoration:underline">Dibújalo aquí</a>.</p>
+    </section>
+    <section class="llamado"><h2 data-r>¿Ninguno es el tuyo?</h2><a class="boton" href="casa-navaja.html#probador">Dibuja tu corte</a></section>
+  </main>
+  <footer class="pie"><p class="rotulo">Nos vemos<br>en la silla</p><nav aria-label="Pie"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html">Estilos</a><a href="casa-navaja-regalo.html">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav><p>Casa Navaja es una marca ficticia: nombres, precios y dirección son de muestra. Sitio creado por Mara Code.</p></footer>
+  <dialog class="v ficha" id="v-estilo" aria-labelledby="v-nombre"><div class="v__caja" tabindex="-1" autofocus>
+    <div class="v-est"><div class="v-est__cara" data-v="cara" aria-hidden="true"></div><div class="v-est__txt"><h2 id="v-nombre" data-v="nombre"></h2><p data-v="nota"></p><p><strong>Pídelo así:</strong> <span data-v="receta"></span></p>
+      <dl><div><dt>Retoque</dt><dd data-v="cada"></dd></div><div><dt>Arreglarlo en casa</dt><dd data-v="diario"></dd></div><div><dt>Precio</dt><dd data-v="precio"></dd></div></dl>
+      <div class="v-est__b"><a class="boton" data-v="probar" href="casa-navaja.html#probador">Probarlo y reservar</a><button type="button" class="boton" data-mover="-1" aria-label="Corte anterior">←</button><button type="button" class="boton" data-mover="1" aria-label="Corte siguiente">→</button></div></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/casa-navaja.js?v=16"></script>
+</body>
+</html>

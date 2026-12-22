@@ -1,0 +1,19 @@
+{
+  "name": "Estudio Rivera · Arquitectura",
+  "short_name": "Estudio Rivera",
+  "description": "Portafolio de arquitectura contemporánea en Morelos con planos SVG interactivos y recorrido 3D en primera persona.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

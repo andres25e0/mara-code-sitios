@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Café en grano de Café Aurora (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Café en grano y guía para prepararlo de una cafetería ficticia, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFD9BF">
+  <link rel="icon" href="img/cafe-aurora.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/bricolage-grotesque-opsz.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/cafe-aurora.css?v=16">
+</head>
+<body data-demo="menu">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="cafe-aurora.html">Café Aurora</a>
+    <nav class="cab__menu" id="menu" aria-label="Café Aurora"><a href="cafe-aurora-menu.html">Menú</a><a href="cafe-aurora-grano.html" aria-current="page">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav>
+    <button type="button" class="mi-pedido" data-abrir="v-pedido" data-pedido-boton aria-label="Ver pedido">Pedido<b data-pedido-n>0</b></button><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="gr" aria-labelledby="t-gr"><div class="gr__t"><h1 id="t-gr">Para tu casa</h1><p>Los tres orígenes de nuestra barra, tostados aquí cada martes. Dinos cómo lo preparas y te lo molemos a tu medida.</p></div>
+      <ul class="bolsas" data-bolsas><li class="bolsa-g" data-bolsa-g="coatepec" data-r style="--d:0s"><svg viewBox="0 0 200 240" aria-hidden="true"><path d="M44 30h112l12 194a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8z" fill="#D9A877"/><path d="M44 30h112l-6 20H50z" fill="#C48E5C"/><path d="M60 30c0-12 10-20 40-20s40 8 40 20" fill="none" stroke="#3A0E08" stroke-width="5"/><rect x="52" y="96" width="96" height="92" rx="46" fill="#FF8A66"/><ellipse cx="100" cy="142" rx="17" ry="25" fill="#3A0E08" transform="rotate(24 100 142)"/><path d="M92 122c10 12 6 28 16 40" fill="none" stroke="#FF8A66" stroke-width="4" stroke-linecap="round"/></svg><h2>Coatepec</h2><p class="bolsa-g__r">Veracruz, 1,200 metros</p><p>Naranja, piloncillo y nuez.</p>
+        <div class="pildoras" data-g-tam role="group" aria-label="Tamaño de Coatepec"><button type="button" value="250" aria-pressed="true">250 g · $165</button><button type="button" value="500" aria-pressed="false">500 g · $295</button></div>
+        <label class="bolsa-g__m">Molido para <select data-g-mol><option>Grano entero</option><option selected>Filtro</option><option>Prensa</option><option>Espresso</option><option>Moka</option></select></label>
+        <button type="button" class="boton" data-g-agregar>Agregar al pedido</button></li><li class="bolsa-g" data-bolsa-g="pluma" data-r style="--d:0.08s"><svg viewBox="0 0 200 240" aria-hidden="true"><path d="M44 30h112l12 194a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8z" fill="#D9A877"/><path d="M44 30h112l-6 20H50z" fill="#C48E5C"/><path d="M60 30c0-12 10-20 40-20s40 8 40 20" fill="none" stroke="#3A0E08" stroke-width="5"/><rect x="52" y="96" width="96" height="92" rx="46" fill="#FFCF4A"/><ellipse cx="100" cy="142" rx="17" ry="25" fill="#3A0E08" transform="rotate(24 100 142)"/><path d="M92 122c10 12 6 28 16 40" fill="none" stroke="#FFCF4A" stroke-width="4" stroke-linecap="round"/></svg><h2>Pluma Hidalgo</h2><p class="bolsa-g__r">Oaxaca, 1,300 metros</p><p>Flores, miel y chocolate con leche.</p>
+        <div class="pildoras" data-g-tam role="group" aria-label="Tamaño de Pluma Hidalgo"><button type="button" value="250" aria-pressed="true">250 g · $185</button><button type="button" value="500" aria-pressed="false">500 g · $335</button></div>
+        <label class="bolsa-g__m">Molido para <select data-g-mol><option>Grano entero</option><option>Filtro</option><option selected>Prensa</option><option>Espresso</option><option>Moka</option></select></label>
+        <button type="button" class="boton" data-g-agregar>Agregar al pedido</button></li><li class="bolsa-g" data-bolsa-g="soconusco" data-r style="--d:0.16s"><svg viewBox="0 0 200 240" aria-hidden="true"><path d="M44 30h112l12 194a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8z" fill="#D9A877"/><path d="M44 30h112l-6 20H50z" fill="#C48E5C"/><path d="M60 30c0-12 10-20 40-20s40 8 40 20" fill="none" stroke="#3A0E08" stroke-width="5"/><rect x="52" y="96" width="96" height="92" rx="46" fill="#C7341E"/><ellipse cx="100" cy="142" rx="17" ry="25" fill="#3A0E08" transform="rotate(24 100 142)"/><path d="M92 122c10 12 6 28 16 40" fill="none" stroke="#C7341E" stroke-width="4" stroke-linecap="round"/></svg><h2>Soconusco</h2><p class="bolsa-g__r">Chiapas, 1,100 metros</p><p>Cacao, caramelo y mucho cuerpo.</p>
+        <div class="pildoras" data-g-tam role="group" aria-label="Tamaño de Soconusco"><button type="button" value="250" aria-pressed="true">250 g · $155</button><button type="button" value="500" aria-pressed="false">500 g · $279</button></div>
+        <label class="bolsa-g__m">Molido para <select data-g-mol><option>Grano entero</option><option>Filtro</option><option>Prensa</option><option selected>Espresso</option><option>Moka</option></select></label>
+        <button type="button" class="boton" data-g-agregar>Agregar al pedido</button></li></ul></section>
+    <section class="metodo" data-metodo aria-labelledby="t-met">
+      <div class="metodo__c"><h2 class="titulo" id="t-met" data-r>¿Cómo lo preparas?</h2>
+        <div class="pildoras" data-m-met role="group" aria-label="Método"><button type="button" value="V60" aria-pressed="true">V60</button><button type="button" value="Prensa" aria-pressed="false">Prensa francesa</button><button type="button" value="Chemex" aria-pressed="false">Chemex</button><button type="button" value="Moka" aria-pressed="false">Moka</button><button type="button" value="Cold brew" aria-pressed="false">Cold brew</button></div>
+        <label class="tazas" for="tazas">¿Cuántas tazas? <b data-m-tazas-t></b></label><input id="tazas" type="range" min="1" max="6" value="2" data-m-tazas>
+        <dl class="receta"><div><dt>Café</dt><dd data-m="g"></dd></div><div><dt>Agua</dt><dd data-m="ml"></dd></div><div><dt>Molienda</dt><dd data-m="mol"></dd></div><div><dt>Temperatura</dt><dd data-m="temp"></dd></div></dl>
+        <p class="metodo__n" data-m="nota"></p></div>
+      <div class="cron" data-cron><div class="cron__r"><svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="96"/><circle cx="110" cy="110" r="96" data-c-aro/></svg><div><span class="cron__t" data-c-reloj role="timer">0:00</span><span data-c-paso aria-live="polite"></span><b data-c-meta></b></div></div>
+        <ol class="cron__l" data-c-pasos></ol><div class="cron__b"><button type="button" class="boton" data-c-va>Empezar</button><button type="button" class="enlace" data-c-reinicia>Reiniciar</button></div></div>
+    </section>
+  </main>
+  <footer class="pie"><div class="pie__d"><p>Avenida de Ejemplo 48, Col. Centro.<br>Café Aurora es una marca ficticia: precios, eventos y dirección son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="cafe-aurora-menu.html">Menú</a><a href="cafe-aurora-grano.html">Café en grano</a><a href="cafe-aurora.html#arma">Arma tu café</a><a href="cafe-aurora.html#mesas">Reserva</a><a href="cafe-aurora.html#casa">Visítanos</a></nav></div><strong aria-hidden="true">Café Aurora</strong></footer>
+  <dialog class="v hoja" id="v-pedido" aria-labelledby="t-ped"><div class="v__caja" tabindex="-1" autofocus><h2 id="t-ped">Tu pedido</h2>
+    <div data-arma><ul data-pedido-lista></ul><div class="hoja__pie"><div class="pildoras" data-donde role="group" aria-label="Dónde lo quieres"><button type="button" aria-pressed="true">Para llevar</button><button type="button" aria-pressed="false">En mi mesa</button></div><label class="campo" data-mesa-campo hidden>Número de mesa <input type="number" min="1" max="11" value="4" inputmode="numeric"></label><p><span>Total</span><b data-pedido-total>$0</b></p><button type="button" class="boton" data-pedido-pedir>Pedir (demostración)</button></div></div>
+    <div data-hecho hidden><div class="ticket" data-ticket role="status"></div><button type="button" class="boton" data-otro>Hacer otro pedido</button></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar pedido">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/cafe-aurora.js?v=16"></script>
+</body>
+</html>

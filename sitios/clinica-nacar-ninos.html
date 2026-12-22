@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Niños en Clínica Nácar (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Guía de dientes de leche de una clínica dental ficticia, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F6FAFC">
+  <link rel="icon" href="img/clinica-nacar.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/google-sans-flex.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/clinica-nacar.css?v=16">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="clinica-nacar.html"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#00677E"/><path d="M17 9.6c-2.5-2.1-7.6-2-8 3.1-.2 3.5 1.5 5 1.9 8.7.4 3 1 5.6 2.5 5.6 1.9 0 1.4-5.9 3.6-5.9s1.7 5.9 3.6 5.9c1.5 0 2.1-2.6 2.5-5.6.4-3.7 2.1-5.2 1.9-8.7-.4-5.1-5.5-5.2-8-3.1z" fill="#fff"/><path d="M12.6 12.8c1.3-.9 2.9-.7 4.3.2" fill="none" stroke="#B6EAFF" stroke-width="1.9" stroke-linecap="round"/></svg>Clínica Nácar</a>
+    <nav class="cab__menu" id="menu" aria-label="Clínica Nácar"><a href="clinica-nacar-tratamientos.html">Tratamientos</a><a href="clinica-nacar.html#urgencias">Urgencias</a><a href="clinica-nacar.html#equipo">Equipo</a><a href="clinica-nacar-ninos.html" aria-current="page">Niños</a><a href="clinica-nacar-consejos.html">Consejos</a><a href="clinica-nacar.html#visita">Visítanos</a></nav>
+    <a class="boton" href="clinica-nacar.html#agenda" data-agendar="Revisión">Agendar</a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="ninos" data-ninos aria-labelledby="t-nin">
+      <div><p class="eti">Odontopediatría</p><h1 id="t-nin">¿Qué diente le toca?</h1><p>Mueve la edad y mira qué dientes ya salieron, cuáles vienen y cuáles están por caerse. Cada niño lleva su propio ritmo: unos meses antes o después es normal.</p>
+        <label for="edad">Edad</label><input id="edad" class="rango" type="range" min="0" max="156" step="6" value="18" data-edad><p class="ninos__e" data-edad-t aria-live="polite"></p><p class="ninos__x" data-edad-x aria-live="polite"></p>
+        <div class="leyenda"><span><i class="sale"></i>Saliendo</span><span><i></i>De leche</span><span><i class="cambia"></i>Por caerse</span><span><i class="perm"></i>Permanente</span></div></div>
+      <div class="boca"><svg viewBox="112 44 376 414" data-boca role="img" aria-label="Dientes de leche vistos desde arriba"></svg></div>
+    </section>
+    <section class="sec sec--c" aria-labelledby="t-est"><div class="estrellas" data-estrellas>
+      <div><p class="eti">Para la casa</p><h2 class="titulo" id="t-est" data-r>Tabla de estrellas</h2><p class="sub">Una estrella por cada cepillado: en la mañana y en la noche. Se guarda en este celular.</p><div class="estrellas__c"><b data-e-n></b><span data-e-m aria-live="polite"></span></div><button type="button" class="texto" data-e-borrar style="margin-top:10px">Empezar otra semana</button></div>
+      <div class="tabla-e" data-tabla-e role="group" aria-label="Cepillados de la semana"></div>
+    </div></section>
+    <ul class="consejos" style="margin-top:clamp(40px,5vw,70px)"><li data-r style="--d:0s"><b>Primera visita</b><p>Al salir el primer diente, o antes del primer año. Es para conocernos: casi siempre se sienta en tus piernas.</p></li><li data-r style="--d:0.06s"><b>Pasta con flúor</b><p>Del tamaño de un grano de arroz hasta los tres años; después, del tamaño de un chícharo.</p></li><li data-r style="--d:0.12s"><b>El biberón de la noche</b><p>Si se duerme con leche o jugo, los dientes de arriba se dañan rápido. Mejor agua.</p></li></ul>
+    <section class="sec sec--c sec--o" aria-labelledby="t-cit"><div class="cabeza" style="margin:0"><div><h2 class="titulo" id="t-cit">Con la Dra. Sofía</h2><p class="sub">Treinta minutos, sin prisas, con dibujos en el techo y premio al final. Si tu hijo tiene miedo, la primera cita puede ser solo para conocer el consultorio.</p></div><div class="inicio__b"><a class="boton boton--b" href="clinica-nacar.html#agenda" data-agendar="Niños">Agendar cita para niños</a><a class="boton boton--l" style="color:#fff" href="clinica-nacar-consejos.html?a=ninos-primera">Cómo prepararlo</a></div></div></section>
+  </main>
+  <footer class="pie"><div class="pie__g">
+    <div><h2>Clínica Nácar</h2><p>Odontología general, ortodoncia y niños. Calle de Ejemplo 210, consultorio 3. Lunes a viernes de 9:00 a 19:00 y sábado de 9:00 a 14:00.</p><p style="margin-top:12px">Clínica Nácar es una marca ficticia: personas, precios, dirección y horarios son de muestra. La orientación de este sitio no sustituye una consulta. Sitio creado por Mara Code.</p></div>
+    <nav aria-label="Clínica"><h2>Clínica</h2><a href="clinica-nacar-tratamientos.html">Tratamientos y precios</a><a href="clinica-nacar.html#equipo">Equipo</a><a href="clinica-nacar.html#primera">Primera visita</a><a href="clinica-nacar.html#pagos">Formas de pago</a></nav>
+    <nav aria-label="Pacientes"><h2>Pacientes</h2><a href="clinica-nacar.html#duele">¿Qué te duele?</a><a href="clinica-nacar.html#urgencias">Urgencias</a><a href="clinica-nacar-ninos.html">Niños</a><a href="clinica-nacar-consejos.html">Consejos</a></nav>
+    <nav aria-label="Visítanos"><h2>Visítanos</h2><a href="clinica-nacar.html#visita">Cómo llegar</a><a href="clinica-nacar.html#agenda">Agendar cita</a><a href="clinica-nacar.html#preguntas">Preguntas frecuentes</a></nav>
+  </div><strong aria-hidden="true">Nácar</strong></footer>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/clinica-nacar.js?v=16"></script>
+</body>
+</html>

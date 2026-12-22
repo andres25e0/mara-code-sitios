@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inscríbete en Pulso Gym (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Inscripción en línea de un gimnasio ficticio, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#D4F55E">
+  <link rel="icon" href="img/pulso-gym.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/anybody.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/familjen-grotesk.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/pulso-gym.css?v=16">
+</head>
+<body data-demo="membresias">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca ancho" href="pulso-gym.html">Pulso Gym</a>
+    <nav class="cab__menu" id="menu" aria-label="Pulso Gym"><a href="pulso-gym-clases.html">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html" aria-current="page">Inscríbete</a></nav>
+    <a class="boton" href="pulso-gym-clases.html#mi-semana">Mi semana<b data-mias hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="alta" data-alta aria-labelledby="t-alta">
+      <div class="alta__t"><h1 id="t-alta">Inscríbete</h1><p>Tres pasos y sales con tu credencial. El pago se hace en recepción el día que vengas: aquí no te pedimos tarjeta.</p></div>
+      <div class="alta__g">
+        <form class="alta__f" data-alta-f novalidate>
+          <ol class="alta__p" aria-label="Pasos"><li data-p-ind>Plan</li><li data-p-ind>Tu rutina</li><li data-p-ind>Tus datos</li></ol>
+          <div data-paso><fieldset><legend>Elige tu plan</legend><div class="planes-a" data-a="plan" role="group" aria-label="Plan"><button type="button" value="mensual" aria-pressed="false"><b class="ancho">Mensual</b><span>$499</span><small>Sin permanencia</small></button><button type="button" value="trimestral" aria-pressed="false"><b class="ancho">Trimestral</b><span>$1,349</span><small>$450 al mes</small></button><button type="button" value="anual" aria-pressed="false"><b class="ancho">Anual</b><span>$4,990</span><small>$416 al mes · el que más conviene</small></button></div></fieldset></div>
+          <div data-paso hidden><fieldset><legend>¿Qué buscas?</legend><div class="teclas" data-a="meta" role="group" aria-label="¿Qué buscas?"><button type="button" value="fuerza" aria-pressed="false">Fuerza</button><button type="button" value="cardio" aria-pressed="false">Cardio</button><button type="button" value="movilidad" aria-pressed="false">Movilidad</button><button type="button" value="cero" aria-pressed="false">Empezar de cero</button></div></fieldset>
+            <fieldset><legend>¿A qué hora puedes venir?</legend><div class="teclas" data-a="hora" role="group" aria-label="¿A qué hora puedes venir?"><button type="button" value="07:00" aria-pressed="false">Temprano, 7:00</button><button type="button" value="09:00" aria-pressed="false">Media mañana, 9:00</button><button type="button" value="18:30" aria-pressed="false">Tarde, 18:30</button><button type="button" value="20:00" aria-pressed="false">Noche, 20:00</button></div></fieldset>
+            <div class="sugeridas"><p>Tu primera semana</p><ul data-a-sug></ul></div></div>
+          <div data-paso hidden><label class="alta__l" for="nombre-a">¿Cómo te llamas?</label><input id="nombre-a" type="text" data-a-nombre maxlength="26" autocomplete="off" placeholder="Nombre y apellido">
+            <fieldset><legend>Color de tu credencial</legend><div class="teclas" data-a="color" role="group" aria-label="Color de tu credencial"><button type="button" value="lima" aria-pressed="false">Lima</button><button type="button" value="negro" aria-pressed="false">Negro</button><button type="button" value="blanco" aria-pressed="false">Blanco</button></div></fieldset>
+            <p class="alta__nota">Es una inscripción de ejemplo: no se guarda en ningún lado fuera de tu navegador y no se envía a nadie.</p></div>
+          <div data-listo hidden><h2 class="ancho">¡Bienvenido!</h2><p data-a-resumen></p><div class="alta__b2"><button type="button" class="boton boton--lima" data-a-bajar>Descargar credencial</button><button type="button" class="boton" data-a-clases>Apartar mi primera semana</button><button type="button" class="enlace" data-a-otra>Empezar de nuevo</button></div></div>
+          <div class="alta__b" data-a-nav><button type="button" class="boton boton--l" data-a-atras>Atrás</button><button type="submit" class="boton" data-a-sig>Siguiente</button></div>
+        </form>
+        <div class="pase-a" data-pase data-color="lima" role="img" aria-label="Vista previa de tu credencial">
+          <div class="pase-a__a"><span class="ancho">Pulso</span><small data-pa="plan">Plan</small></div>
+          <strong data-pa="nombre">Tu nombre</strong>
+          <div class="pase-a__qr" data-pa="qr"></div>
+          <dl><div><dt>Socio</dt><dd data-pa="num"></dd></div><div><dt>Vence</dt><dd data-pa="vence"></dd></div></dl>
+          <p>Credencial de ejemplo · sin valor</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie"><p class="ancho" aria-hidden="true">Nos vemos en el piso</p><div class="pie__d"><p>Boulevard de Ejemplo 300. Lunes a viernes de 6:00 a 22:00, sábado de 7:00 a 15:00.<br>Pulso Gym es una marca ficticia: personas, precios y horarios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="pulso-gym-clases.html">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html">Inscríbete</a></nav></div></footer>
+  <script defer src="../assets/js/qr.js?v=16"></script>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/pulso-gym.js?v=16"></script>
+</body>
+</html>

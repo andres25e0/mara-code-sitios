@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mercado Alba, tienda (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Sitio de ejemplo de una tienda ficticia, creado por Mara Code para mostrar cómo puede verse tu negocio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F1F6E4">
+  <link rel="icon" href="img/mercado-alba.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/young-serif.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/rethink-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/mercado-alba.css?v=16">
+</head>
+<body data-demo="catalogo">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="mercado-alba.html">Mercado Alba</a>
+    <nav class="cab__menu" id="menu" aria-label="Mercado Alba"><a href="mercado-alba-tienda.html">Tienda</a><a href="mercado-alba-semana.html">Tu semana</a><a href="mercado-alba.html#recetas">Recetas</a><a href="mercado-alba.html#temporada">De temporada</a><a href="mercado-alba.html#entregas">Entregas</a></nav>
+    <button type="button" class="bolsa" data-bolsa data-abrir="v-bolsa" aria-label="Ver bolsa"><span data-total>Bolsa</span><b data-n aria-live="polite">0</b></button><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <div class="toldo" aria-hidden="true"></div>
+    <section class="puesto">
+      <div data-r><h1>Del mercado a tu puerta, hoy mismo.</h1><p>Fruta que sí huele a fruta, pan de esta mañana y lo que falta en la alacena. Tú eliges, nosotros cargamos.</p><div class="puesto__b"><a class="boton" href="mercado-alba-tienda.html">Entrar a la tienda</a><span data-cuenta></span></div></div>
+      <div class="cajones" data-r="foto" style="--d:.1s">
+        <button type="button" class="cajon" data-cajon="verdura" aria-label="Agregar verdura surtida, 48 pesos el kilo"><img src="../assets/images/fotos/verduras.webp" srcset="../assets/images/fotos/p/verduras.webp 400w, ../assets/images/fotos/m/verduras.webp 900w, ../assets/images/fotos/verduras.webp 1600w" sizes="(max-width: 700px) 40vw, 24vw" alt="" width="1600" height="1050" fetchpriority="high"><span class="cartel"><small>Verdura surtida</small>$48 el kilo</span></button>
+        <button type="button" class="cajon" data-cajon="fresa" aria-label="Agregar fresa, 62 pesos el medio kilo"><img src="../assets/images/fotos/fresas.webp" srcset="../assets/images/fotos/p/fresas.webp 400w, ../assets/images/fotos/fresas.webp 900w" sizes="20vw" alt="" width="900" height="900" loading="lazy" decoding="async"><span class="cartel"><small>Fresa</small>$62 el medio</span></button>
+        <button type="button" class="cajon" data-cajon="aguacate" aria-label="Agregar aguacate, 78 pesos el kilo"><img src="../assets/images/fotos/aguacate.webp" srcset="../assets/images/fotos/p/aguacate.webp 400w, ../assets/images/fotos/aguacate.webp 900w" sizes="20vw" alt="" width="900" height="900" loading="lazy" decoding="async"><span class="cartel"><small>Aguacate</small>$78</span></button>
+        <button type="button" class="cajon" data-cajon="citricos" aria-label="Agregar surtido de cítricos, 38 pesos el kilo"><img src="../assets/images/fotos/citricos.webp" srcset="../assets/images/fotos/p/citricos.webp 400w, ../assets/images/fotos/citricos.webp 900w" sizes="(max-width: 700px) 48vw, 32vw" alt="" width="900" height="900" loading="lazy" decoding="async"><span class="cartel"><small>Surtido de cítricos</small>$38 el kilo</span></button>
+      </div>
+    </section>
+
+    <section class="semana" aria-labelledby="t-sem">
+      <div class="semana__t"><h2 class="titulo" id="t-sem" data-r>Lo de esta semana</h2><div class="flechas"><button type="button" data-ir="-1" aria-label="Productos anteriores"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-ir="1" aria-label="Más productos"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+      <ul class="riel" data-riel></ul>
+    </section>
+
+    <section class="recetas" id="recetas" data-recetas aria-labelledby="t-rec">
+      <div class="recetas__f" aria-hidden="true"><img class="va" src="../assets/images/fotos/ensalada.webp" srcset="../assets/images/fotos/m/ensalada.webp 900w, ../assets/images/fotos/ensalada.webp 1200w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="1200" height="900" loading="lazy" decoding="async" data-receta-foto><img src="../assets/images/fotos/crema-calabaza.webp" srcset="../assets/images/fotos/p/crema-calabaza.webp 400w, ../assets/images/fotos/crema-calabaza.webp 900w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="900" height="900" loading="lazy" decoding="async" data-receta-foto><img src="../assets/images/fotos/hotcakes.webp" srcset="../assets/images/fotos/p/hotcakes.webp 400w, ../assets/images/fotos/hotcakes.webp 900w" sizes="(max-width: 700px) 72vw, 50vw" alt="" width="900" height="900" loading="lazy" decoding="async" data-receta-foto></div>
+      <div class="recetas__t"><h2 class="titulo" id="t-rec">¿Qué cocino hoy?</h2><div class="pildoras" data-receta-tabs role="group" aria-label="Recetas"><button type="button" value="0" aria-pressed="true">Ensalada</button><button type="button" value="1" aria-pressed="false">Crema</button><button type="button" value="2" aria-pressed="false">Desayuno</button></div>
+        <h3 data-receta-nombre aria-live="polite"></h3><div class="recetas__d"><span data-receta-tiempo></span><div class="cuantos" role="group" aria-label="Personas"><button type="button" data-gente-mas="-2" aria-label="Menos personas">−</button><span><b data-gente>2</b> personas</span><button type="button" data-gente-mas="2" aria-label="Más personas">+</button></div></div>
+        <ul data-ingredientes></ul><p data-receta-como></p><div class="recetas__p"><button type="button" class="boton" data-receta-echar>Echar todo a la bolsa</button><b data-receta-total></b></div></div>
+    </section>
+
+    <section class="tiempo" id="temporada" aria-labelledby="t-tem">
+      <div class="tiempo__t"><h2 class="titulo" id="t-tem" data-r>Cada mes sabe distinto.</h2><p class="cosecha" data-cosecha aria-live="polite"></p></div>
+      <div class="calendario"><table data-calendario aria-label="Calendario de temporada"></table></div>
+    </section>
+
+    <section class="canasta" id="canasta" data-canasta aria-labelledby="t-can">
+      <div class="canasta__l"><h2 class="titulo" id="t-can" data-r>Llena tu canasta</h2><p>Precio fijo según el tamaño. Escoge tú o deja que el marchante la complete con lo mejor del día.</p><div class="pildoras" data-canasta-tam role="group" aria-label="Tamaño de la canasta"><button type="button" value="Chica" aria-pressed="false">Chica</button><button type="button" value="Mediana" aria-pressed="true">Mediana</button><button type="button" value="Grande" aria-pressed="false">Grande</button></div><div class="opciones" data-opciones role="group" aria-label="Qué lleva"></div><button type="button" class="enlace" data-llenar>Que la complete el marchante</button></div>
+      <div class="canasta__r"><div class="cesta"><div class="huecos" data-huecos></div></div><div class="canasta__p"><span data-canasta-txt aria-live="polite"></span><b data-canasta-precio></b><button type="button" class="boton" data-canasta-ok disabled>A la bolsa</button></div></div>
+    </section>
+
+    <section class="envio" id="entregas" data-envio aria-labelledby="t-env">
+      <div data-r><h2 class="titulo" id="t-env">¿A dónde te lo llevamos?</h2><div class="pildoras" data-zonas role="group" aria-label="Colonia"></div><p data-zona-txt aria-live="polite"></p></div>
+      <div class="turnos" data-turnos role="group" aria-label="Horario de entrega"></div>
+    </section>
+
+    <section class="gente" aria-labelledby="t-gen">
+      <h2 class="titulo" id="t-gen" data-r>Sabemos quién lo sembró</h2>
+      <ul><li data-r><img src="../assets/images/fotos/canasta.webp" srcset="../assets/images/fotos/m/canasta.webp 900w, ../assets/images/fotos/canasta.webp 1200w" sizes="(max-width: 700px) 72vw, 40vw" alt="" width="1200" height="900" loading="lazy" decoding="async"><div><h3>La parcela de Chela</h3><p>Verdura de hoja, jitomate y calabaza. Nos manda foto a las cinco de la mañana de lo que va a cortar.</p></div></li>
+        <li data-r style="--d:.08s"><div><h3>Horno de los Ruiz</h3><p>Harina, agua, sal y paciencia. Hornean de madrugada para que el pan te llegue tibio.</p></div><small>Pan de masa madre, conchas y croissants</small></li>
+        <li data-r style="--d:.16s"><div><h3>Apiario El Azahar</h3><p>Treinta colmenas entre naranjos. La miel cambia de color según el mes, y está bien.</p></div><small>Miel y velas</small></li></ul>
+    </section>
+
+    <section class="dudas" aria-labelledby="t-dud"><h2 class="titulo" id="t-dud" data-r>Antes de pedir</h2><div class="faq"><details name="duda"><summary>¿Y si algo llega golpeado?</summary><p>Nos mandas una foto y te lo cambiamos en la siguiente vuelta, o te lo descontamos. Sin cuestionario.</p></details><details name="duda"><summary>¿Cuánto cuesta el envío?</summary><p>Cincuenta y nueve pesos, o gratis a partir de $499.</p></details><details name="duda"><summary>¿Puedo pedir que escojan maduro?</summary><p>Sí. Al agregar fruta, escríbenos para cuándo la quieres y la elegimos en ese punto.</p></details><details name="duda"><summary>¿Usan bolsas de plástico?</summary><p>No. Va en caja de cartón que recogemos en tu siguiente pedido.</p></details><details name="duda"><summary>¿Cómo pago?</summary><p>En línea con tarjeta, por transferencia o al recibir.</p></details></div></section>
+  </main>
+  <footer class="pie"><div class="toldo" aria-hidden="true"></div><div class="pie__d"><p>Andador de Ejemplo 7, Mercado Municipal. <span data-estado></span>.<br>Mercado Alba es una marca ficticia: productos, precios y personas son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="mercado-alba-tienda.html">Tienda</a><a href="mercado-alba-semana.html">Tu semana</a><a href="mercado-alba.html#recetas">Recetas</a><a href="mercado-alba.html#temporada">De temporada</a><a href="mercado-alba.html#entregas">Entregas</a></nav></div><strong aria-hidden="true">Mercado Alba</strong></footer>
+  <dialog class="v hoja" id="v-bolsa" aria-labelledby="t-bol"><div class="v__caja" tabindex="-1" autofocus><h2 id="t-bol">Tu bolsa</h2>
+    <div data-compra><div class="gratis"><span data-falta></span><i><span data-barra></span></i></div><ul data-lista></ul>
+      <div class="cuentas"><form class="cupon" data-cupon-f><input type="text" aria-label="Cupón" placeholder="¿Tienes cupón? Prueba ALBA10" autocomplete="off" maxlength="12"><button type="submit">Aplicar</button></form><p data-cupon-ok hidden><span>Cupón ALBA10</span><span>10 % menos</span></p><p><span>Productos</span><span data-r="sub"></span></p><p hidden><span>Descuento</span><span data-r="desc"></span></p><p><span>Envío</span><span data-r="env"></span></p><p class="tot"><span>Total</span><b data-r="total"></b></p><p><small data-entrega></small></p><button type="button" class="boton" data-pagar>Pedir (demostración)</button><button type="button" class="enlace" data-compartir>Copiar mi lista</button></div></div>
+    <div data-hecho hidden><div class="nota" data-nota role="status"></div><button type="button" class="boton" data-seguir>Seguir comprando</button></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar bolsa">×</button></dialog>
+  <dialog class="v ficha" id="v-producto" aria-labelledby="t-pro"><div class="v__caja" tabindex="-1" autofocus><div class="fp"><div data-p="foto"></div><div class="fp__t"><h2 id="t-pro" data-p="nombre"></h2><p data-p="desc"></p><div class="fp__p"><div><b data-p="precio"></b><small data-p="unidad"></small></div><span data-p="mas"></span></div><div class="rel"><p>Va bien con</p><div data-p="rel"></div></div></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/mercado-alba.js?v=16"></script>
+</body>
+</html>

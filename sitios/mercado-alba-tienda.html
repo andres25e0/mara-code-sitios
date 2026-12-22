@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tienda de Mercado Alba (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Tienda en línea de una marca ficticia, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F1F6E4">
+  <link rel="icon" href="img/mercado-alba.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/young-serif.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/rethink-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/mercado-alba.css?v=16">
+</head>
+<body data-demo="catalogo">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="mercado-alba.html">Mercado Alba</a>
+    <nav class="cab__menu" id="menu" aria-label="Mercado Alba"><a href="mercado-alba-tienda.html" aria-current="page">Tienda</a><a href="mercado-alba-semana.html">Tu semana</a><a href="mercado-alba.html#recetas">Recetas</a><a href="mercado-alba.html#temporada">De temporada</a><a href="mercado-alba.html#entregas">Entregas</a></nav>
+    <button type="button" class="bolsa" data-bolsa data-abrir="v-bolsa" aria-label="Ver bolsa"><span data-total>Bolsa</span><b data-n aria-live="polite">0</b></button><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <div class="toldo" aria-hidden="true"></div>
+    <section class="tienda">
+      <div class="tienda__t"><h1>La tienda</h1><label class="buscar"><span class="solo-lector">Buscar productos</span><input type="search" data-buscar placeholder="Busca pan, miel, aguacate…" autocomplete="off"></label></div>
+      <aside class="lado" aria-label="Filtros"><div class="cats" data-cats role="group" aria-label="Categorías"></div><div class="lado__x"><label><span data-max-txt>Hasta $210</span><input type="range" min="20" max="210" step="5" value="210" data-max></label><label>Ordenar<select data-orden><option value="puesto">Como en el puesto</option><option value="barato">Del más barato</option><option value="caro">Del más caro</option><option value="abc">De la A a la Z</option></select></label></div><div class="pildoras"><button type="button" data-temp aria-pressed="false">Solo de temporada</button></div></aside>
+      <div><p class="tienda__n" data-tienda-n aria-live="polite"></p><ul class="rejilla" data-tienda></ul><p data-tienda-nada hidden style="font-size:1.25rem">Hoy no trajimos nada así. <button type="button" class="enlace" data-tienda-todo>Ver toda la tienda</button></p></div>
+    </section>
+  </main>
+  <footer class="pie"><div class="toldo" aria-hidden="true"></div><div class="pie__d"><p>Andador de Ejemplo 7, Mercado Municipal. <span data-estado></span>.<br>Mercado Alba es una marca ficticia: productos, precios y personas son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="mercado-alba-tienda.html">Tienda</a><a href="mercado-alba-semana.html">Tu semana</a><a href="mercado-alba.html#recetas">Recetas</a><a href="mercado-alba.html#temporada">De temporada</a><a href="mercado-alba.html#entregas">Entregas</a></nav></div><strong aria-hidden="true">Mercado Alba</strong></footer>
+  <dialog class="v hoja" id="v-bolsa" aria-labelledby="t-bol"><div class="v__caja" tabindex="-1" autofocus><h2 id="t-bol">Tu bolsa</h2>
+    <div data-compra><div class="gratis"><span data-falta></span><i><span data-barra></span></i></div><ul data-lista></ul>
+      <div class="cuentas"><form class="cupon" data-cupon-f><input type="text" aria-label="Cupón" placeholder="¿Tienes cupón? Prueba ALBA10" autocomplete="off" maxlength="12"><button type="submit">Aplicar</button></form><p data-cupon-ok hidden><span>Cupón ALBA10</span><span>10 % menos</span></p><p><span>Productos</span><span data-r="sub"></span></p><p hidden><span>Descuento</span><span data-r="desc"></span></p><p><span>Envío</span><span data-r="env"></span></p><p class="tot"><span>Total</span><b data-r="total"></b></p><p><small data-entrega></small></p><button type="button" class="boton" data-pagar>Pedir (demostración)</button><button type="button" class="enlace" data-compartir>Copiar mi lista</button></div></div>
+    <div data-hecho hidden><div class="nota" data-nota role="status"></div><button type="button" class="boton" data-seguir>Seguir comprando</button></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar bolsa">×</button></dialog>
+  <dialog class="v ficha" id="v-producto" aria-labelledby="t-pro"><div class="v__caja" tabindex="-1" autofocus><div class="fp"><div data-p="foto"></div><div class="fp__t"><h2 id="t-pro" data-p="nombre"></h2><p data-p="desc"></p><div class="fp__p"><div><b data-p="precio"></b><small data-p="unidad"></small></div><span data-p="mas"></span></div><div class="rel"><p>Va bien con</p><div data-p="rel"></div></div></div></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/mercado-alba.js?v=16"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Regala un corte en Casa Navaja (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Tarjeta de regalo de una barbería ficticia, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#12100E">
+  <link rel="icon" href="img/casa-navaja.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/barlow-condensed-800.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/albert-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/casa-navaja.css?v=16">
+</head>
+<body data-demo="citas">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca rotulo" href="casa-navaja.html">Casa Navaja</a>
+    <nav class="cab__menu" id="menu" aria-label="Casa Navaja"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html">Estilos</a><a href="casa-navaja-regalo.html" aria-current="page">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav>
+    <a class="boton" href="casa-navaja.html#reserva">Reservar</a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="reg" data-regalo aria-labelledby="t-reg">
+      <div class="reg__t"><h1 id="t-reg" class="grande" data-r>Regala<br>un corte</h1><p data-r style="--d:.08s">Arma la tarjeta, descárgala y mándala por donde quieras. Se cambia en la caja con su folio, con cualquier barbero.</p></div>
+      <div class="reg__g">
+        <div class="reg__c">
+          <fieldset><legend>¿Qué regalas?</legend><div class="opciones opciones--3" data-rg="que" role="group" aria-label="Qué regalas"><button type="button" value="clasico" aria-pressed="false">Corte clásico<small>$180</small></button><button type="button" value="barba" aria-pressed="false">Corte + barba<small>$260</small></button><button type="button" value="arreglo" aria-pressed="false">Arreglo de barba<small>$150</small></button><button type="button" value="m300" aria-pressed="false">Monto libre<small>$300</small></button><button type="button" value="m500" aria-pressed="false">Monto libre<small>$500</small></button><button type="button" value="m800" aria-pressed="false">Monto libre<small>$800</small></button></div></fieldset>
+          <fieldset><legend>Diseño</legend><div class="opciones" data-rg="dis" role="group" aria-label="Diseño"><button type="button" value="poste" aria-pressed="false">Poste</button><button type="button" value="navaja" aria-pressed="false">Cobre</button><button type="button" value="hueso" aria-pressed="false">Hueso</button></div></fieldset>
+          <div class="reg__dos"><label>Para<input type="text" data-rg-para maxlength="24" autocomplete="off" placeholder="Quien lo recibe"></label><label>De<input type="text" data-rg-de maxlength="24" autocomplete="off" placeholder="Tu nombre"></label></div>
+          <label>Mensaje <small data-rg-cuenta>0 / 90</small><textarea data-rg-msg maxlength="90" rows="2" placeholder="Feliz cumpleaños. Ya te tocaba."></textarea></label>
+        </div>
+        <div class="reg__v">
+          <div class="tarjeta-r" data-rg-tarjeta data-dis="poste" role="img" aria-label="Vista previa de la tarjeta de regalo">
+            <div class="tarjeta-r__a"><span class="rotulo">Casa Navaja</span><span>Tarjeta de regalo</span></div>
+            <p class="tarjeta-r__q rotulo" data-rg-t="que"></p><p class="tarjeta-r__m rotulo" data-rg-t="monto"></p><p class="tarjeta-r__msg" data-rg-t="msg"></p>
+            <div class="tarjeta-r__b"><span>Para <b data-rg-t="para"></b></span><span>De <b data-rg-t="de"></b></span><span data-rg-t="folio"></span></div><span class="sello" aria-hidden="true">Apartada</span>
+          </div>
+          <div class="reg__b"><button type="button" class="boton" data-rg-bajar>Descargar imagen</button><button type="button" class="boton boton--linea" data-rg-apartar>Apartar (demostración)</button></div>
+          <p class="reg__n">Vale seis meses: hasta el <span data-rg-t="vence"></span>. Es una tarjeta de ejemplo y no tiene valor real.</p>
+        </div>
+      </div>
+    </section>
+    <section class="pasos" aria-labelledby="t-pas"><h2 class="grande" id="t-pas" data-r>Así se usa</h2>
+      <ol><li data-r style="--d:0s"><b>Descárgala</b><p>Te queda una imagen lista para WhatsApp, correo o para imprimir en casa.</p></li><li data-r style="--d:0.08s"><b>Que reserve</b><p>Quien la recibe aparta su hora en línea, como cualquier cliente.</p></li><li data-r style="--d:0.16s"><b>Se cambia en la caja</b><p>Con el folio basta. Si el servicio cuesta más, se paga la diferencia.</p></li></ol>
+    </section>
+  </main>
+  <footer class="pie"><p class="rotulo">Nos vemos<br>en la silla</p><nav aria-label="Pie"><a href="casa-navaja.html#servicios">Servicios</a><a href="casa-navaja.html#probador">Prueba tu corte</a><a href="casa-navaja-estilos.html">Estilos</a><a href="casa-navaja-regalo.html">Regala</a><a href="casa-navaja.html#visita">Visítanos</a></nav><p>Casa Navaja es una marca ficticia: nombres, precios y dirección son de muestra. Sitio creado por Mara Code.</p></footer>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/casa-navaja.js?v=16"></script>
+</body>
+</html>

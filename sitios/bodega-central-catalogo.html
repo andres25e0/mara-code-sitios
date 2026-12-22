@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catálogo de Bodega Central (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Hoja de pedido de mayoreo de una distribuidora ficticia, creada por Mara Code.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FF5A1F">
+  <link rel="icon" href="img/bodega-central.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/saira.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/bodega-central.css?v=16">
+</head>
+<body data-demo="inventario">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca " href="bodega-central.html">Bodega Central</a>
+    <nav class="cab__menu" id="menu" aria-label="Bodega Central"><a href="bodega-central-catalogo.html" aria-current="page">Catálogo</a><a href="bodega-central-cuenta.html">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav>
+    <a class="boton" href="bodega-central-catalogo.html">Mi pedido<b data-cuantas hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <div class="cinta" aria-hidden="true"></div>
+    <section class="cat">
+      <div class="cat__t"><h1>Hoja de pedido</h1><p>Escribe cuántas cajas quieres y pasa al siguiente con Enter. El precio baja solo a partir de 5 y de 10 cajas.</p></div>
+      <div><div class="cat__f"><div class="teclas" data-lineas role="group" aria-label="Línea"><button type="button" value="Todo" aria-pressed="true">Todo</button><button type="button" value="Abarrotes" aria-pressed="false">Abarrotes</button><button type="button" value="Bebidas" aria-pressed="false">Bebidas</button><button type="button" value="Limpieza" aria-pressed="false">Limpieza</button></div><div class="teclas"><button type="button" data-rack aria-pressed="false">Solo en rack</button></div><input type="search" data-buscar placeholder="Busca un producto" aria-label="Busca un producto" autocomplete="off"><p data-hoja-n aria-live="polite"></p></div>
+        <div class="hojap"><table><thead><tr><th scope="col">Producto</th><th scope="col">Existencia</th><th scope="col" class="num">1 a 4</th><th scope="col" class="num">5 a 9</th><th scope="col" class="num">10 o más</th><th scope="col">Cajas</th><th scope="col" class="num">Importe</th></tr></thead><tbody data-hoja></tbody></table><p data-hoja-nada hidden style="padding:30px 20px">No manejamos eso todavía. Prueba con otra palabra.</p></div></div>
+      <aside class="resumen" aria-label="Resumen del pedido"><span>Tu pedido</span><b data-h="total" aria-live="polite">$0</b><div class="tarima" data-h="tarima" aria-hidden="true"></div><dl><div><dt>Cajas</dt><dd data-h="cajas">0</dd></div><div><dt>Tarimas</dt><dd data-h="tar">0</dd></div><div><dt>Peso</dt><dd data-h="kg">0 kg</dd></div><div hidden><dt>Ahorras</dt><dd data-h="ahorro"></dd></div></dl><div class="resumen__m"><span data-h="min"></span><i><span data-h="barra"></span></i></div><button type="button" class="boton boton--n" data-enviar data-necesita disabled>Enviar (demostración)</button><div class="resumen__x"><button type="button" data-ultimo>Repetir el último</button><button type="button" data-csv data-necesita disabled>Bajar para Excel</button><button type="button" data-imprimir data-necesita disabled>Imprimir</button><button type="button" data-vaciar data-necesita disabled>Vaciar</button></div></aside>
+    </section>
+  </main>
+  <footer class="pie"><div class="cinta" aria-hidden="true"></div><div class="pie__i"><strong aria-hidden="true">Bodega Central</strong><div class="pie__d"><p>Parque Industrial de Ejemplo, nave 4. Pedidos de lunes a sábado, hasta las 18:00.<br>Bodega Central es una marca ficticia: productos, precios y folios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="bodega-central-catalogo.html">Catálogo</a><a href="bodega-central-cuenta.html">Mi cuenta</a><a href="bodega-central.html#rastreo">Rastrear</a><a href="bodega-central.html#ganancia">Tu ganancia</a><a href="bodega-central.html#alta">Hazte cliente</a></nav></div></div></footer>
+  <dialog class="v ficha" id="v-fin" aria-labelledby="t-fin"><div class="v__caja" tabindex="-1" autofocus><div class="fin"><h2 id="t-fin">Pedido recibido</h2><div data-fin-txt></div><a class="boton" href="bodega-central.html#rastreo">Ver cómo se rastrea</a></div></div><button class="v__x" type="button" data-cerrar aria-label="Cerrar">×</button></dialog>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/bodega-central.js?v=16"></script>
+</body>
+</html>

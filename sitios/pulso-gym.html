@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pulso Gym, gimnasio (sitio de ejemplo de Mara Code)</title>
+  <meta name="description" content="Sitio de ejemplo de un gimnasio ficticio, creado por Mara Code para mostrar cómo puede verse tu negocio.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#D4F55E">
+  <link rel="icon" href="img/pulso-gym.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/anybody.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/familjen-grotesk.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/sitios.css?v=16">
+  <link rel="stylesheet" href="css/pulso-gym.css?v=16">
+</head>
+<body data-demo="membresias">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cab"><a class="cab__marca ancho" href="pulso-gym.html">Pulso Gym</a>
+    <nav class="cab__menu" id="menu" aria-label="Pulso Gym"><a href="pulso-gym-clases.html">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html">Inscríbete</a></nav>
+    <a class="boton" href="pulso-gym-clases.html#mi-semana">Mi semana<b data-mias hidden>0</b></a><button class="cab__mas" type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><i></i><i></i></button></header>
+  <main id="contenido">
+    <section class="salida">
+      <h1 aria-label="Pulso Gym">Pulso</h1>
+      <div class="atleta"><img src="../assets/images/fotos/gimnasio-2.webp" alt="Atleta de espaldas antes de entrenar" width="900" height="900" fetchpriority="high"></div>
+      <svg class="pulso" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path data-pulso d=""/></svg>
+      <div class="salida__pie"><div><span class="luz" data-estado>Lunes a sábado</span><p>Entrena a tu ritmo. Nosotros ponemos el piso, las pesas y la música.</p></div><div class="salida__d"><button type="button" class="lpm" data-acelera aria-label="Acelerar el pulso"><b data-lpm>64</b>latidos</button><a class="boton" href="#hoy">Ver clases de hoy</a></div></div>
+    </section>
+
+    <section class="clases" id="hoy" aria-labelledby="t-cla">
+      <div><h2 class="titulo" id="t-cla" data-r>¿Qué toca hoy?</h2><div class="teclas" data-dias role="group" aria-label="Día de la semana"></div><a class="boton" href="pulso-gym-clases.html">Horario completo</a></div>
+      <ul class="lista" data-lista></ul>
+    </section>
+
+    <section class="crono descansa" id="intervalos" data-crono aria-labelledby="t-cro">
+      <div class="crono__i"><h2 class="titulo" id="t-cro">No esperes al lunes</h2><p>Ocho rondas, cuatro ejercicios, cero equipo. Hazlo aquí mismo, con lo que traes puesto.</p><div class="teclas" data-modo role="group" aria-label="Intensidad"><button type="button" value="Suave" aria-pressed="false">Suave</button><button type="button" value="Parejo" aria-pressed="true">Parejo</button><button type="button" value="Fuerte" aria-pressed="false">Fuerte</button></div><p data-modo-txt></p><div class="rondas" data-rondas aria-hidden="true"></div><button type="button" class="boton boton--lima" data-ir>Empezar</button><div class="crono__x"><button type="button" data-saltar>Saltar</button><button type="button" data-cero>Reiniciar</button><button type="button" data-sonido aria-pressed="true">Con sonido</button></div></div>
+      <div class="aro"><svg viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="140"/><circle cx="160" cy="160" r="140" data-aro/></svg><div class="aro__t" role="timer"><strong data-seg>5</strong><b data-ej aria-live="polite">Prepárate</b><span data-tip></span></div></div>
+    </section>
+
+    <section class="plansem" id="plan" data-plan aria-labelledby="t-sem">
+      <div><h2 class="titulo" id="t-sem" data-r>Tu semana, armada</h2><fieldset><legend>¿Qué buscas?</legend><div class="teclas" data-meta role="group" aria-label="Meta"><button type="button" value="Más fuerza" aria-pressed="true">Más fuerza</button><button type="button" value="Más aire" aria-pressed="false">Más aire</button><button type="button" value="Moverme mejor" aria-pressed="false">Moverme mejor</button><button type="button" value="Volver a empezar" aria-pressed="false">Volver a empezar</button></div></fieldset><fieldset><legend>¿A qué hora puedes?</legend><div class="teclas" data-turno role="group" aria-label="Turno"><button type="button" value="manana" aria-pressed="false">Por la mañana</button><button type="button" value="tarde" aria-pressed="true">Por la tarde</button></div></fieldset><div class="plansem__c"><label for="cuantos">Días por semana: <span data-dias-n>3</span></label><input id="cuantos" type="range" min="1" max="6" value="3" data-cuantos></div></div>
+      <div class="plansem__r"><ul class="semana" data-semana aria-label="Plan sugerido"></ul><p data-plan-txt aria-live="polite"></p><button type="button" class="boton" data-plan-ok>Apartar estas clases</button></div>
+    </section>
+
+    <section class="recorrido" data-recorrido aria-labelledby="t-recor">
+      <div class="recorrido__f"><img src="../assets/images/fotos/gimnasio.webp" srcset="../assets/images/fotos/m/gimnasio.webp 900w, ../assets/images/fotos/gimnasio.webp 1800w" sizes="(max-width: 700px) 72vw, 100vw" alt="Sala del gimnasio con bicicletas y barra olímpica" width="1800" height="1200" loading="lazy" decoding="async"><button type="button" data-punto style="left:22%;top:50%" aria-pressed="false" aria-label="Bicicletas">1</button><button type="button" data-punto style="left:78%;top:56%" aria-pressed="false" aria-label="Barra olímpica">2</button><button type="button" data-punto style="left:50%;top:64%" aria-pressed="false" aria-label="Tapete">3</button><button type="button" data-punto style="left:52%;top:34%" aria-pressed="false" aria-label="Pantalla">4</button></div>
+      <div class="recorrido__t" aria-live="polite"><h2 id="t-recor">Date una vuelta</h2><div data-sitio hidden><b>Bicicletas</b><p>Veinte, con resistencia magnética. Fuera de clase son de uso libre.</p></div><div data-sitio hidden><b>Barra olímpica</b><p>Dos racks y discos de hule, para soltar sin miedo. Siempre hay alguien que te cuida la espalda.</p></div><div data-sitio hidden><b>Tapete</b><p>Cuarenta metros libres para estirar, saltar la cuerda o tirarse un rato.</p></div><div data-sitio hidden><b>Pantalla</b><p>Aquí sale el circuito del día y la canción que está sonando.</p></div><p>Toca los puntos para acercarte.</p></div>
+    </section>
+
+    <section class="planes" id="planes" data-planes aria-labelledby="t-pla">
+      <div class="planes__t"><h2 class="titulo" id="t-pla" data-r>Sin letras chiquitas.</h2><label>Si vienes <span data-veces-txt>3 veces</span> por semana, cada visita te sale en:<input type="range" min="1" max="6" value="3" data-veces></label></div>
+      <ul>
+        <li class="plan" data-r style="--d:0s"><h3>Mensual</h3><p class="ancho">$499</p><ul><li>Piso, pesas y clases</li><li>Credencial digital</li><li>Lo dejas cuando quieras</li></ul><p class="plan__v"><span>Por visita</span><b data-visita="mensual"></b></p></li>
+        <li class="plan" data-r style="--d:0.08s"><h3>Trimestral</h3><p class="ancho">$1,349</p><ul><li>Todo lo del mensual</li><li>Evaluación física</li><li>Ahorras 10 %</li></ul><p class="plan__v"><span>Por visita</span><b data-visita="trimestral"></b></p></li>
+        <li class="plan" data-r style="--d:0.16s"><h3>Anual</h3><p class="ancho">$4,990</p><ul><li>Todo lo del trimestral</li><li>Dos invitados al mes</li><li>Ahorras 17 %</li></ul><p class="plan__v"><span>Por visita</span><b data-visita="anual"></b></p></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="t-equ"><h2 class="titulo equipo__t" id="t-equ" data-r>Quién te va a corregir</h2>
+      <ul class="equipo"><li data-r style="--d:0s"><img src="../assets/images/fotos/pesas.webp" srcset="../assets/images/fotos/m/pesas.webp 900w, ../assets/images/fotos/pesas.webp 1400w" sizes="(max-width: 860px) 72vw, 33vw" alt="" width="1400" height="1000" loading="lazy" decoding="async"><div><h3>Tomás</h3><p>Fuerza y box. Cuenta las repeticiones en voz alta, y siempre le salen dos de más.</p></div></li><li data-r style="--d:0.08s"><img src="../assets/images/fotos/yoga.webp" srcset="../assets/images/fotos/m/yoga.webp 900w, ../assets/images/fotos/yoga.webp 1200w" sizes="(max-width: 860px) 72vw, 33vw" alt="" width="1200" height="900" loading="lazy" decoding="async"><div><h3>Irene</h3><p>Yoga, pilates y movilidad. Si te duele algo, empieza con ella.</p></div></li><li data-r style="--d:0.16s"><img src="../assets/images/fotos/estiramiento.webp" srcset="../assets/images/fotos/m/estiramiento.webp 900w, ../assets/images/fotos/estiramiento.webp 1200w" sizes="(max-width: 860px) 72vw, 33vw" alt="" width="1200" height="900" loading="lazy" decoding="async"><div><h3>Dani</h3><p>Ciclo, funcional y baile. La lista de canciones es intocable.</p></div></li></ul></section>
+
+    <section class="pase" id="credencial" aria-labelledby="t-cre">
+      <div data-r><h2 id="t-cre">Tu entrada va en el celular.</h2><p>Tu nombre, tu vigencia y tu código para entrar, siempre al día. También puede guardarse en Google Wallet.</p><a class="boton" href="pulso-gym-inscripcion.html">Crear mi credencial</a></div>
+      <div class="credencial" data-r="foto"><span>Pulso Gym</span><strong>Ana Ramírez</strong><small><span>PG-1040</span><span>Vence 12/2027</span></small></div>
+    </section>
+
+    <section class="dudas" aria-labelledby="t-dud"><h2 class="titulo" id="t-dud" data-r>¿Dudas?</h2><div class="faq"><details name="duda"><summary>Nunca he ido a un gimnasio, ¿por dónde empiezo?</summary><p>Por una clase de movilidad o funcional. Llega diez minutos antes, di que es tu primera vez y te acompañamos.</p></details><details name="duda"><summary>¿Puedo probar antes de inscribirme?</summary><p>Sí, tu primera clase es gratis. Solo apártala.</p></details><details name="duda"><summary>¿Qué pasa si aparto y no llego?</summary><p>Nada la primera vez. A la tercera te pedimos apartar el mismo día, para no dejar fuera a nadie.</p></details><details name="duda"><summary>¿Hay regaderas y casilleros?</summary><p>Sí a las dos. Trae candado y sandalias.</p></details><details name="duda"><summary>¿Puedo pausar mi plan?</summary><p>El trimestral una vez y el anual dos, hasta por treinta días.</p></details></div></section>
+  </main>
+  <footer class="pie"><p class="ancho" aria-hidden="true">Nos vemos en el piso</p><div class="pie__d"><p>Boulevard de Ejemplo 300. Lunes a viernes de 6:00 a 22:00, sábado de 7:00 a 15:00.<br>Pulso Gym es una marca ficticia: personas, precios y horarios son de muestra. Sitio creado por Mara Code.</p><nav aria-label="Pie"><a href="pulso-gym-clases.html">Clases</a><a href="pulso-gym.html#intervalos">Entrena ya</a><a href="pulso-gym.html#plan">Tu plan</a><a href="pulso-gym.html#planes">Precios</a><a href="pulso-gym-inscripcion.html">Inscríbete</a></nav></div></footer>
+  <script defer src="../assets/js/sitios.js?v=16"></script>
+  <script defer src="js/pulso-gym.js?v=16"></script>
+</body>
+</html>
